@@ -18,7 +18,38 @@
 <div class="file">
   <div class="sheet">
     <header class="masthead"><a class="name" href="index.html">Omphile Maano</a></header>
-    <main class="paper" id="main">
+    <main class="paper graph" id="main">
+      <div class="page-head">
+        <h1>How an office network fits together</h1>
+      </div>
+      <p class="page-lede">A study model based on what I’m learning for Network+. It isn’t a map of a real company.</p>
+      <div class="net">
+        <div class="diagram" role="group" aria-label="Office network diagram">
+          <div class="trunk"><button type="button" class="dev dev-cloud" data-dev="internet" aria-pressed="false"><span class="dev-n">Internet</span></button></div>
+          <div class="trunk"><button type="button" class="dev" data-dev="router" aria-pressed="true"><span class="dev-n">Router</span><span class="mono">192.168.1.1</span></button></div>
+          <div class="trunk"><button type="button" class="dev" data-dev="switch" aria-pressed="false"><span class="dev-n">Switch</span><span class="mono">192.168.1.2</span></button></div>
+          <div class="devices">
+            <div class="cell"><button type="button" class="dev" data-dev="pcs" aria-pressed="false"><span class="dev-n">Office PCs</span><span class="mono">DHCP</span></button></div>
+            <div class="cell"><button type="button" class="dev" data-dev="printer" aria-pressed="false"><span class="dev-n">Printer</span><span class="mono">192.168.1.20</span></button></div>
+            <div class="cell"><button type="button" class="dev" data-dev="server" aria-pressed="false"><span class="dev-n">File server</span><span class="mono">192.168.1.10</span></button></div>
+            <div class="cell"><button type="button" class="dev" data-dev="ap" aria-pressed="false"><span class="dev-n">Access point</span><span class="mono">192.168.1.3</span></button></div>
+          </div>
+          <div class="wl"><div class="cell"><button type="button" class="dev dev-cloud" data-dev="wireless" aria-pressed="false"><span class="dev-n">Wireless</span><span class="mono">laptops, phones</span></button></div></div>
+        </div>
+        <div class="net-side">
+          <span class="hand">Click any device.</span>
+          <section class="dev-card card" aria-live="polite" aria-label="Selected device">
+            <span class="tape" aria-hidden="true"></span>
+            <h2 class="dev-name">Router</h2>
+            <p class="dev-ip mono">192.168.1.1</p>
+            <h3>What it does</h3>
+            <p class="dev-what">Connects the office to the internet and hands out addresses to the PCs.</p>
+            <h3>How I’d test it</h3>
+            <p><code class="dev-cmd">ping 192.168.1.1</code></p>
+            <p class="dev-tip">No reply? Check the cable, then the switch.</p>
+          </section>
+        </div>
+      </div>
     </main>
     <footer class="foot">© 2026 Omphile Molefe Maano</footer>
   </div>
@@ -30,5 +61,6 @@
     <a class="ftab" href="contact.html">Contact</a>
   </nav>
 </div>
+<script src="js/network.js"></script>
 </body>
 </html>
