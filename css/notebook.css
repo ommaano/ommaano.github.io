@@ -236,7 +236,7 @@ html.intro-wait{background:#0b0d12}
 .facts{margin:40px 0 0;display:grid;row-gap:10px}
 .facts div{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:16px}
 .facts dt{font-weight:600;font-size:15px;color:var(--ink)}
-.facts dd{margin:0;font-size:15px}
+.facts dd{margin:0;font-size:15px;overflow-wrap:anywhere;min-width:0}
 .facts a{font-weight:500;text-underline-offset:3px}
 @media (max-width:760px){
   .contact{margin-top:32px}
