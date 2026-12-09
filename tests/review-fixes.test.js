@@ -1,0 +1,17 @@
+const {test,before,after}=require('node:test');const assert=require('node:assert');const fs=require('fs'),path=require('path');const {chromium}=require('playwright');
+const {startServer,openPage}=require('./helpers');
+let srv,browser;before(async()=>{srv=await startServer();browser=await chromium.launch();});after(async()=>{await browser.close();await srv.close();});
+test('intro LAN map shortcut opens the network page',()=>{const s=fs.readFileSync(path.join(__dirname,'../intro/intro.js'),'utf8');
+  assert.ok(!s.includes('openLanMap'),'no call to the old one-page function');assert.ok(s.includes("id==='lan')enterSite(()=>{location.href='network.html';})"));});
+test('tab focus ring is on top and inset',async()=>{for(const w of [1440,390]){const {page,ctx}=await openPage(browser,srv.url+'experience.html',{width:w,height:800});
+  await page.keyboard.press('Tab');await page.focus('nav.tabs a[href="certificates.html"]');await page.keyboard.press('Shift+Tab');await page.keyboard.press('Tab');
+  const r=await page.evaluate(()=>{const t=document.activeElement,cs=getComputedStyle(t);return {href:t.getAttribute('href'),z:+cs.zIndex||0,pos:cs.position,off:parseFloat(cs.outlineOffset),style:cs.outlineStyle};});
+  assert.strictEqual(r.href,'certificates.html');assert.strictEqual(r.style,'solid');assert.ok(r.off<=0,'inset @'+w);if(w===1440){assert.ok(r.z>=3&&r.pos!=='static','above paper '+JSON.stringify(r));}await ctx.close();}});
+test('without JS the contact page has no dead controls',async()=>{let {page,ctx}=await openPage(browser,srv.url+'contact.html',{js:false});
+  const r=await page.evaluate(()=>({copy:document.querySelector('.copy-row').getBoundingClientRect().height,email:document.querySelector('.email').getBoundingClientRect().height,deadLinks:[...document.querySelectorAll('a[href="#"]')].length}));
+  assert.deepStrictEqual(r,{copy:0,email:0,deadLinks:0});await ctx.close();
+  ({page,ctx}=await openPage(browser,srv.url+'contact.html'));const v=await page.evaluate(()=>({copy:document.querySelector('.copy-row').getBoundingClientRect().height>0,email:document.querySelector('.email').getBoundingClientRect().height>0,href:document.querySelector('[data-ct=m]').getAttribute('href').startsWith('mailto:')}));
+  assert.deepStrictEqual(v,{copy:true,email:true,href:true});await ctx.close();});
+test('cable tags rest tilted with rotate so the swing starts from the resting angle',async()=>{const {page,ctx}=await openPage(browser,srv.url+'index.html');
+  const r=await page.$$eval('.cable .tag',t=>t.map(x=>[getComputedStyle(x).rotate,getComputedStyle(x).transform]));
+  assert.deepStrictEqual(r,[['-1.5deg','none'],['1.5deg','none'],['-1.5deg','none'],['1.5deg','none']]);await ctx.close();});

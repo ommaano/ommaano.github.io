@@ -32,6 +32,8 @@ p{margin:0}
 .tabs{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;margin-left:-1px;z-index:0}
 .ftab{display:block;width:100%;padding:16px 18px 16px 20px;margin-top:-6px;background:var(--card);border:1px solid rgba(75,96,127,.3);border-left:0;border-radius:0 8px 8px 0;color:var(--slate);font-weight:500;font-size:15px;text-decoration:none;transition:transform .15s ease,background-color .15s ease;box-shadow:0 8px 16px -14px rgba(29,29,31,.5)}
 .ftab:first-child{margin-top:0}
+.ftab:focus-visible{position:relative;z-index:3;outline-offset:-3px}
+.tabs:focus-within{z-index:2}
 .ftab:hover{transform:translateX(4px);background:var(--cream)}
 .ftab[aria-current=page]{position:relative;z-index:2;background:var(--paper);color:var(--ink);font-weight:600;transform:translateX(-1px);margin-left:0;width:calc(100% + 1px)}
 
@@ -90,8 +92,8 @@ html.intro-wait{background:#0b0d12}
 .cable li::before{content:"";position:absolute;top:0;left:50%;width:1px;height:24px;background:var(--slate)}
 .tag{position:relative;display:inline-block;padding:14px 16px 10px;background:var(--cream);border:1px solid rgba(75,96,127,.45);border-radius:3px;color:var(--ink);font-weight:500;font-size:15px;line-height:1.2;white-space:nowrap;transform-origin:50% -22px}
 .tag::before{content:"";position:absolute;top:5px;left:50%;width:12px;height:4px;margin-left:-6px;border-radius:1px;background:var(--paper);border:1px solid rgba(75,96,127,.45)}
-.cable li:nth-child(odd) .tag{transform:rotate(-1.5deg)}
-.cable li:nth-child(even) .tag{transform:rotate(1.5deg)}
+.cable li:nth-child(odd) .tag{rotate:-1.5deg}
+.cable li:nth-child(even) .tag{rotate:1.5deg}
 @media (hover:hover){.cable li:hover .tag{animation:swing 1.1s ease-in-out}}
 @keyframes swing{0%{transform:rotate(0)}25%{transform:rotate(4deg)}50%{transform:rotate(-3deg)}75%{transform:rotate(1.5deg)}100%{transform:rotate(0)}}
 .replay-row{margin-top:40px}
@@ -233,6 +235,7 @@ html.intro-wait{background:#0b0d12}
 .copy-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin-top:22px}
 .copy-row .btn-cta{min-width:150px}
 .copy-status{font-size:13px}
+.email[hidden],.copy-row[hidden]{display:none}
 .facts{margin:40px 0 0;display:grid;row-gap:10px}
 .facts div{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:16px}
 .facts dt{font-weight:600;font-size:15px;color:var(--ink)}

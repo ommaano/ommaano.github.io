@@ -341,7 +341,7 @@ function start(opts){
   else if(id==='note'){if(!NP.path)openPath([...HOME,'Desktop','notes.txt']);else openWin('note');}
   else if(id==='notes')openPath([...HOME,'Desktop','notes.txt']);
   else if(id==='music'){openWin('music');if(!MU.playing)mpPlay();}
-  else if(id==='lan')enterSite(()=>window.openLanMap&&window.openLanMap());
+  else if(id==='lan')enterSite(()=>{location.href='network.html';});
   else if(id==='cv')enterSite(()=>{location.href='experience.html';});
   else if(id==='set'||id==='set2'){closeMenus();$('.qs').hidden=false;syncQS();}};
  const openPath=p=>{const r=resolve([],p.join('\\'));if(!r.node)return false;if(r.node.t==='d'){X.path=r.path;launch('files');xRender();return true;}const name=r.path[r.path.length-1],n=r.node;
