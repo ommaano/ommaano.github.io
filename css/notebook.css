@@ -192,3 +192,35 @@ html.intro-wait{background:#0b0d12}
   .net-side{display:contents}
   .net-side .hand{order:-1;margin:0 0 -8px}
 }
+
+/* ---------- certificates and projects: taped cards ---------- */
+.deck{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:40px;row-gap:56px;margin-top:56px}
+.cert{display:flex;flex-direction:column;min-height:190px;padding:30px 22px 20px}
+.cert .tape{top:-14px;left:50%;margin-left:-45px}
+.cert h2{font-size:18px;font-weight:600;line-height:1.3}
+.issuer{margin-top:8px;font-size:14px;line-height:1.45}
+.cert-foot{margin-top:auto;padding-top:18px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.when{font:400 12px/1 var(--mono);color:var(--slate)}
+.studying{display:inline-block;padding:5px 8px;border:1px solid var(--slate);border-radius:3px;font:400 12px/1 var(--mono);color:var(--slate)}
+.deck>:nth-child(6n+1){transform:rotate(1deg)}.deck>:nth-child(6n+1) .tape{transform:rotate(-3deg)}
+.deck>:nth-child(6n+2){transform:rotate(-1deg)}.deck>:nth-child(6n+2) .tape{transform:rotate(2deg)}
+.deck>:nth-child(6n+3){transform:rotate(.5deg)}.deck>:nth-child(6n+3) .tape{transform:rotate(-2deg)}
+.deck>:nth-child(6n+4){transform:rotate(-.5deg)}.deck>:nth-child(6n+4) .tape{transform:rotate(3deg)}
+.deck>:nth-child(6n+5){transform:rotate(1deg)}.deck>:nth-child(6n+5) .tape{transform:rotate(-2deg)}
+.deck>:nth-child(6n){transform:rotate(-1deg)}.deck>:nth-child(6n) .tape{transform:rotate(2deg)}
+.project{position:relative}
+.project.project{transform:none}
+.shot{min-height:200px;margin:0 0 26px}
+.shot .tape{top:-14px;left:50%;margin-left:-45px}
+.project:nth-child(1) .shot{transform:rotate(-1.5deg)}
+.project:nth-child(2) .shot{transform:rotate(1deg)}
+.project:nth-child(3) .shot{transform:rotate(-1deg)}
+.project h2{font-size:22px;font-weight:600}
+.meta{margin-top:6px;font:400 12px/1.4 var(--mono);color:var(--slate)}
+.desc{margin-top:12px;font-size:16px;line-height:1.5}
+.code{display:inline-block;margin-top:14px;font-weight:500;font-size:15px;text-underline-offset:3px}
+@media (max-width:1120px) and (min-width:761px){.deck{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:760px){
+  .deck{grid-template-columns:minmax(0,1fr);row-gap:44px;margin-top:40px}
+  .cert{min-height:0}
+}
