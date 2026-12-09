@@ -109,3 +109,30 @@ html.intro-wait{background:#0b0d12}
   .cable li{flex:0 0 50%;min-width:0}
   .tag{font-size:14px;padding:13px 10px 9px;white-space:normal;text-align:center;max-width:calc(100% - 10px)}
 }
+
+/* ---------- shared page heading ---------- */
+.page-head{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:28px;row-gap:4px;padding-top:14px}
+.page-head .hand{transform:rotate(-2deg) translateY(-4px)}
+
+/* ---------- experience ---------- */
+.job{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 260px;column-gap:56px;margin-top:40px}
+.dates{position:absolute;left:calc(var(--margin-x) * -1 - 32px + 14px);top:6px;width:70px;font:400 12px/1.6 var(--mono);color:var(--slate)}
+.dates time{display:block}
+.dates span{display:block;padding-left:2px}
+.role{font-size:24px;font-weight:600;line-height:1.25}
+.company{margin-top:6px}
+.duties{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;row-gap:36px;margin-top:40px}
+.duties h3{font-size:17px;font-weight:600;color:var(--ink);margin:0 0 8px}
+.duties p{font-size:16px;line-height:1.5}
+.duties p+p{margin-top:10px}
+.work-ph{align-self:start;min-height:300px;margin:4px 0 0;transform:rotate(2deg)}
+.work-ph .tape{top:-15px;left:50%;margin-left:-45px;transform:rotate(-3deg)}
+@media (max-width:1120px) and (min-width:761px){.job{grid-template-columns:minmax(0,1fr) 210px;column-gap:32px}.duties{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){
+  .page-head{padding-top:4px}
+  .job{grid-template-columns:minmax(0,1fr);margin-top:28px}
+  .dates{position:static;width:auto;margin-bottom:8px;font-size:13px}
+  .dates time,.dates span{display:inline;padding:0}
+  .duties{grid-template-columns:minmax(0,1fr);row-gap:28px;margin-top:28px}
+  .work-ph{min-height:220px;margin-top:44px;transform:rotate(1deg)}
+}
