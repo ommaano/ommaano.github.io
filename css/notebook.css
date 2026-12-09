@@ -1,0 +1,74 @@
+/* Omphile Maano — the workbench notebook */
+:root{
+  --paper:#f4ede4;--card:#efe3d6;--cream:#e8d8c9;--desk:#ddcab8;
+  --slate:#4b607f;--ink:#1d1d1f;--body:#3d3f45;--cta:#f3701e;
+  --rule:rgba(75,96,127,.13);--margin:rgba(75,96,127,.35);
+  --sans:"Schibsted Grotesk",system-ui,sans-serif;--hand:Kalam,"Segoe Print","Bradley Hand",cursive;--mono:"DM Mono",ui-monospace,Consolas,monospace;
+  --pad-l:128px;--pad-r:72px;--margin-x:96px;--tab-w:148px;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--desk);color:var(--body);font:400 17px/1.55 var(--sans)}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--slate)}
+:focus-visible{outline:2px solid var(--slate);outline-offset:3px}
+h1,h2,h3{color:var(--ink);margin:0}
+h1{font-weight:700;font-size:clamp(36px,4.6vw,56px);line-height:1.04;letter-spacing:-.02em}
+h2{font-weight:600;font-size:17px;line-height:1.3}
+p{margin:0}
+.skip{position:absolute;left:-9999px;top:8px;background:var(--ink);color:var(--paper);padding:8px 14px;z-index:20}
+.skip:focus{left:8px}
+
+/* the file: a sheet of paper with tabs sticking out on the right */
+.file{display:grid;grid-template-columns:minmax(0,1fr) var(--tab-w);max-width:calc(1100px + var(--tab-w));margin:0 auto;padding:40px 24px 64px}
+.sheet{position:relative;background-color:var(--paper);background-image:repeating-linear-gradient(to bottom,transparent 0 31px,var(--rule) 31px 32px);background-position:0 0;box-shadow:0 1px 0 rgba(29,29,31,.06),0 18px 40px -24px rgba(29,29,31,.35);min-height:calc(100vh - 104px);display:flex;flex-direction:column;z-index:1}
+.sheet::before{content:"";position:absolute;top:0;bottom:0;left:var(--margin-x);width:1px;background:var(--margin);pointer-events:none;z-index:3}
+.masthead{display:flex;align-items:center;min-height:96px;padding:0 var(--pad-r) 0 var(--pad-l)}
+.name{font-weight:600;font-size:18px;color:var(--ink);text-decoration:none}
+.name:hover{text-decoration:underline;text-decoration-color:var(--slate);text-underline-offset:4px}
+.paper{flex:1;padding:0 var(--pad-r) 72px var(--pad-l);view-transition-name:paper}
+.foot{display:flex;align-items:center;min-height:64px;margin:0 var(--pad-r) 0 var(--pad-l);border-top:1px solid var(--margin);font:400 12px/1 var(--mono);color:var(--slate)}
+
+.tabs{position:sticky;top:120px;align-self:start;display:flex;flex-direction:column;margin-left:-1px;z-index:0}
+.ftab{display:block;width:100%;padding:16px 18px 16px 20px;margin-top:-6px;background:var(--card);border:1px solid rgba(75,96,127,.3);border-left:0;border-radius:0 8px 8px 0;color:var(--slate);font-weight:500;font-size:15px;text-decoration:none;transition:transform .15s ease,background-color .15s ease;box-shadow:0 8px 16px -14px rgba(29,29,31,.5)}
+.ftab:first-child{margin-top:0}
+.ftab:hover{transform:translateX(4px);background:var(--cream)}
+.ftab[aria-current=page]{position:relative;z-index:2;background:var(--paper);color:var(--ink);font-weight:600;transform:translateX(-1px);margin-left:0;width:calc(100% + 1px)}
+
+/* shared notebook pieces */
+.hand{display:inline-block;font:400 22px/1.3 var(--hand);color:var(--slate);transform:rotate(-2deg)}
+.mono{font-family:var(--mono);font-size:13px;color:var(--slate)}
+.tape{position:absolute;width:90px;height:28px;background:rgba(75,96,127,.28);pointer-events:none;z-index:2}
+.card{position:relative;background:var(--card);border:1px solid var(--slate);border-radius:3px}
+.ph{position:relative;border:1.5px dashed var(--slate);border-radius:3px;display:flex;flex-direction:column;justify-content:center;padding:20px 24px;font-size:14px;line-height:1.5;color:var(--body)}
+.ph b{display:block;font-weight:600;color:var(--ink)}
+.graph{background-color:var(--paper);background-image:linear-gradient(to right,rgba(75,96,127,.09) 1px,transparent 1px),linear-gradient(to bottom,rgba(75,96,127,.09) 1px,transparent 1px);background-size:24px 24px}
+.tilt-l{transform:rotate(-1deg)}.tilt-r{transform:rotate(1deg)}
+.btn-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--cta);color:var(--ink);border:0;border-radius:4px;font:600 16px/1 var(--sans);text-decoration:none;cursor:pointer;transition:transform .15s ease}
+.btn-cta:hover{transform:translateY(-1px)}
+
+/* page slide between folders */
+@view-transition{navigation:auto}
+::view-transition-old(paper){animation:180ms ease-in both paper-out}
+::view-transition-new(paper){animation:250ms ease-out both paper-in}
+@keyframes paper-out{to{opacity:0;transform:translateX(-24px)}}
+@keyframes paper-in{from{opacity:0;transform:translateX(24px)}}
+
+/* phones: one column, tabs become a swipeable row on top */
+@media (max-width:760px){
+  :root{--pad-l:28px;--pad-r:20px;--margin-x:12px}
+  body{font-size:16px}
+  .file{display:flex;flex-direction:column;padding:0}
+  .tabs{order:-1;position:sticky;top:0;align-self:stretch;min-width:0;flex-direction:row;overflow-x:auto;scrollbar-width:none;margin:0;background:var(--desk);padding:10px 12px 0;gap:4px;z-index:5}
+  .tabs::-webkit-scrollbar{display:none}
+  .ftab,.ftab:first-child{width:auto;flex:none;margin:0;padding:10px 14px;border:1px solid rgba(75,96,127,.3);border-bottom:0;border-radius:8px 8px 0 0;box-shadow:none;font-size:14px}
+  .ftab:hover{transform:none}
+  .ftab[aria-current=page]{width:auto;transform:none;text-decoration:underline;text-decoration-color:var(--slate);text-underline-offset:5px}
+  .sheet{min-height:calc(100vh - 44px);box-shadow:none}
+  .masthead{min-height:72px}
+}
+
+@media (prefers-reduced-motion:reduce){
+  ::view-transition-group(*),::view-transition-old(*),::view-transition-new(*){animation:none!important}
+  *,*::before,*::after{transition-duration:0s!important;animation:none!important}
+}
