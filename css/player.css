@@ -62,3 +62,10 @@
 .p-note{margin:0;font:400 10px/1.4 var(--px);text-transform:uppercase;color:var(--muted)}
 .ytp.min{width:300px}
 @media (max-width:760px){.ytp{left:10px;right:10px;width:auto}.ytp .p-body{grid-template-columns:1fr}.ytp .p-keys{grid-template-columns:1fr 1.4fr 1fr}.ytp .p-lcd,.ytp .p-vol{grid-column:auto}}
+/* folded while music plays: just the video, still at least 200px tall (YouTube's rule) */
+.player.min.mini{width:300px}
+.player.min.mini .p-body{display:grid;padding:8px}
+.player.mini .p-info,.player.mini .p-marquee,.player.mini .p-keys,.player.mini .p-vol,.player.mini .p-note,.player.mini .p-play2{display:none}
+.player.mini .p-bar-song{display:inline}
+@media (max-width:760px){.player.min.mini{width:236px}.player.mini .p-screen{aspect-ratio:auto;height:200px}}
+#main:focus{outline:none}

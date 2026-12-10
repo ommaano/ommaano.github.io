@@ -2,6 +2,7 @@
 (function(){
   if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion:reduce)').matches)return;
   document.querySelectorAll('.win').forEach(function(el){
+    if(el.classList.contains('tilt'))return;
     el.classList.add('tilt');
     el.addEventListener('pointermove',function(e){var r=el.getBoundingClientRect();
       var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;

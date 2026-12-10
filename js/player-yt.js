@@ -2,14 +2,16 @@
    - Nothing from YouTube loads until the visitor presses play.
    - Uses youtube-nocookie.com (privacy-enhanced mode).
    - The video stays visible (>=200x200) whenever it plays, as YouTube's terms require:
-     pressing play on the folded bar opens the player first. */
+     pressing play on the folded bar opens the player first, and folding while music
+     plays shrinks it to just the video (.mini) instead of stopping it.
+   - js/nav.js swaps pages around this player, so the music carries on between pages. */
 (function(){
 var PLAYLIST_ID='PLQHG7EqynEnM'; /* the YouTube playlist id, from ...?list=PLxxxx */
 var dock=document.querySelector('.player');if(!dock)return;
 var $=function(s){return dock.querySelector(s);};
 var yt=null,ready=false,wantPlay=false,vol=60,fails=0,broken=false;
-function setOpen(o){dock.classList.toggle('min',!o);var m=$('.p-min');m.setAttribute('aria-expanded',String(o));m.setAttribute('aria-label',o?'Fold player':'Open player');m.textContent=o?'–':'+';
- if(!o&&yt&&ready)yt.pauseVideo();}
+function playing(){return !!(yt&&ready&&yt.getPlayerState()===1);}
+function setOpen(o){dock.classList.toggle('min',!o);dock.classList.toggle('mini',!o&&playing());var m=$('.p-min');m.setAttribute('aria-expanded',String(o));m.setAttribute('aria-label',o?'Fold player':'Open player');m.textContent=o?'–':'+';}
 function ui(playing){$('.p-play').setAttribute('aria-pressed',String(playing));$('.p-play').setAttribute('aria-label',playing?'Pause':'Play');dock.classList.toggle('on',playing);}
 function title(){if(!yt||!ready||broken)return;var d=yt.getVideoData()||{},i=yt.getPlaylistIndex(),l=(yt.getPlaylist()||[]).length;
  $('.p-title').textContent=d.title||'Loading…';$('.p-bar-song').textContent=d.title||'YouTube playlist';$('.p-num').textContent=l?('Track '+(i+1)+'/'+l):'Track –';}
@@ -25,7 +27,7 @@ function load(){if(yt)return;
      yt.nextVideo();}}});};
  var s=document.createElement('script');s.src='https://www.youtube.com/iframe_api';document.head.appendChild(s);}
 function play(){setOpen(true);wantPlay=true;if(!yt)load();else if(ready)yt.playVideo();}
-$('.p-play').addEventListener('click',function(){if(yt&&ready&&yt.getPlayerState()===1){yt.pauseVideo();}else play();});
+$('.p-play').addEventListener('click',function(){if(playing()){yt.pauseVideo();}else play();});
 $('.p-play2').addEventListener('click',play);
 $('.p-prev').addEventListener('click',function(){if(yt&&ready)yt.previousVideo();});
 $('.p-next').addEventListener('click',function(){if(yt&&ready)yt.nextVideo();});
