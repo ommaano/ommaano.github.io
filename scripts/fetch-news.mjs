@@ -28,17 +28,18 @@ export function parseFeed(xml) {
 }
 
 async function get(url) {
-  const r = await fetch(url, {headers: {'User-Agent': 'portfolio-news-bot/1.0', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml'}, signal: AbortSignal.timeout(20000)});
+  const r = await fetch(url, {headers: {'User-Agent': 'Mozilla/5.0 (compatible; ommaano-portfolio-news/1.0; +https://ommaano.github.io)', Accept: 'application/rss+xml, application/atom+xml, application/xml, text/xml'}, signal: AbortSignal.timeout(20000)});
   if (!r.ok) throw new Error(`HTTP ${r.status}`);
   return r.text();
 }
 
 export async function build(feeds, fetchText = get, now = new Date()) {
+  const cache = new Map(), once = u => { if (!cache.has(u)) cache.set(u, fetchText(u)); return cache.get(u); };
   const cutoff = now - MAX_AGE_DAYS * 864e5, seen = new Set(), items = [], report = [];
   for (const f of feeds) {
     try {
       const re = f.match ? new RegExp(f.match, 'i') : null;
-      const got = parseFeed(await fetchText(f.url)).filter(i => i.date >= cutoff && (!re || re.test(i.title)));
+      const got = parseFeed(await once(f.url)).filter(i => i.date >= cutoff && (!re || re.test(i.title)));
       for (const i of got) { const k = i.link.split('?')[0]; if (seen.has(k)) continue; seen.add(k);
         items.push({topic: f.topic, source: f.name, title: i.title, link: i.link, date: i.date.toISOString()}); }
       report.push(`ok   ${f.name} (${f.topic}): ${got.length}`);
@@ -56,6 +57,6 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const {items, report} = await build(feeds);
   console.log(report.join('\n'));
   if (!items.length) { console.log('No headlines fetched: keeping the previous news.json'); process.exit(0); }
-  await writeFile(OUT, JSON.stringify({updated: new Date().toISOString(), items}, null, 1) + '\n');
+  await writeFile(OUT, JSON.stringify({updated: new Date().toISOString(), sources: report, items}, null, 1) + '\n');
   console.log(`Wrote ${items.length} headlines`);
 }
