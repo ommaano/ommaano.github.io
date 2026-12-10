@@ -232,7 +232,7 @@ Device data (exact copy):
 
 **Files:** Create `tests/shots.js` (not part of `node --test`).
 
-- [ ] **Step 1: Write the screenshot script.** `node tests/shots.js` saves a full-page PNG of every page at 1440×900 (deviceScaleFactor 1), at iPhone 13 and at iPhone SE to `/tmp/claude-0/s/764268800949/scratchpad/qa/nb/`. It prints any page errors.
+- [ ] **Step 1: Write the screenshot script.** `node tests/shots.js` saves a full-page PNG of every page at 1440×900 (deviceScaleFactor 1), at iPhone 13 and at iPhone SE to `screenshots/`. It prints any page errors.
 - [ ] **Step 2: Look at each screenshot.** Check it against the Figma frame and the Global Constraints: no overlaps, tabs on the right, one note per page, tape only on photos and cards. Fix anything you find and re-run `node --test tests/`. Expected: all PASS.
 - [ ] **Step 3: Commit:** `chore: screenshots and visual fixes`
 - [ ] **Step 4: Don't publish.** Report to the user with the screenshots. Publishing to the existing artifact `b2906d75-4a10-4ed0-a024-ffaf6f3e44c4` happens only after they say yes.

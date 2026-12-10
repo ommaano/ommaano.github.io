@@ -1,6 +1,6 @@
 /* node tests/shots.js [outDir] — full-page screenshots of every page at three sizes; prints page errors */
 const {chromium,devices}=require('playwright');const {startServer,PAGES}=require('./helpers');
-const OUT=(process.argv[2]||'/tmp/claude-0/s/764268800949/scratchpad/qa/nb/final/').replace(/\/?$/,'/');
+const OUT=(process.argv[2]||'screenshots/').replace(/\/?$/,'/');
 require('fs').mkdirSync(OUT,{recursive:true});
 (async()=>{const s=await startServer();const b=await chromium.launch();let bad=0;
 for(const [n,o] of [['desk',{viewport:{width:1440,height:900},deviceScaleFactor:1}],['ip13',{...devices['iPhone 13'],deviceScaleFactor:1}],['ipse',{...devices['iPhone SE'],deviceScaleFactor:1}]]){
