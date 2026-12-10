@@ -58,7 +58,7 @@ Certified        CIW Web Foundation, CIW Web Design, CIW E-Commerce,
 Hobby projects   HTML, CSS, JavaScript, React, SQL, Supabase`,
 projects:`WinLog            Daily wins tracker with a coaching note from an AI model.
                   React, Supabase, an AI API, Recharts · 2025
-                  github.com/ommaanotech-sys/winlog
+                  github.com/ommaano/winlog
 React To-Do App   A task list I built to learn React hooks · 2025
 Movie Store App   Group project on a SQL database · 2021`,
 certs:`Studying   CompTIA A+
@@ -69,7 +69,7 @@ Studying   CompTIA Network+
 2020       CIW E-Commerce Specialist`,
 contact:`Email    ${MAIL}
 Phone    ${window.__ct.d}
-GitHub   github.com/ommaanotech-sys`,
+GitHub   github.com/ommaano`,
 experience:`Mar 2022 – Jun 2024 · Krugersdorp
 IT Support Assistant / Digital Printer Operator — Justagz and Labels
 
@@ -346,7 +346,7 @@ function start(opts){
   else if(id==='set'||id==='set2'){closeMenus();$('.qs').hidden=false;syncQS();}};
  const openPath=p=>{const r=resolve([],p.join('\\'));if(!r.node)return false;if(r.node.t==='d'){X.path=r.path;launch('files');xRender();return true;}const name=r.path[r.path.length-1],n=r.node;
   if(n.app==='web'){launch('web');return true;}if(n.app==='cv'){launch('cv');return true;}if(n.app==='music'){openWin('music');mpLoad(n.track,true);return true;}
-  if(n.app==='zip'){notify('winlog-main.zip','A copy of the WinLog repository. The live code is on github.com/ommaanotech-sys/winlog');return true;}
+  if(n.app==='zip'){notify('winlog-main.zip','A copy of the WinLog repository. The live code is on github.com/ommaano/winlog');return true;}
   if(n.app==='exe'){notify('Wireshark installer','Installers are blocked on this demo laptop. Your IT admin says hi.');return true;}
   NP.path=r.path;const ta=$('.npt');ta.value=n.text;W$('note').querySelector('.wtt em').textContent=`${name} - Notepad`;openWin('note');setTimeout(()=>{ta.focus({preventScroll:true});ta.setSelectionRange(ta.value.length,ta.value.length);npPos();},40);return true;};
 

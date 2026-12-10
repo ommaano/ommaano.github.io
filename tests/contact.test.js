@@ -6,7 +6,7 @@ test('copy',async()=>{const {page,ctx,errors}=await open();
   assert.strictEqual((await page.textContent('h1')).trim(),'Get in touch');
   assert.strictEqual((await page.textContent('.page-lede')).trim(),'I’m looking for a junior IT support, helpdesk or network support role.');
   assert.deepStrictEqual(await page.$$eval('.paper .hand',h=>h.map(x=>x.textContent.trim())),['Happy to talk.']);
-  assert.strictEqual((await page.textContent('a.gh')).trim(),'github.com/ommaanotech-sys');assert.strictEqual(await page.getAttribute('a.gh','href'),'https://github.com/ommaanotech-sys');
+  assert.strictEqual((await page.textContent('a.gh')).trim(),'github.com/ommaano');assert.strictEqual(await page.getAttribute('a.gh','href'),'https://github.com/ommaano');
   assert.ok((await page.textContent('.paper')).includes('Johannesburg'));assert.deepStrictEqual(errors,[]);await ctx.close();});
 test('email shown from __ct',async()=>{const {page,ctx}=await open();const r=await page.evaluate(()=>({t:document.querySelector('[data-ct=e]').textContent,h:document.querySelector('[data-ct=m]').getAttribute('href'),e:window.__ct.e}));
   assert.match(r.e,/@/);assert.strictEqual(r.t,r.e);assert.strictEqual(r.h,'mailto:'+r.e);await ctx.close();});

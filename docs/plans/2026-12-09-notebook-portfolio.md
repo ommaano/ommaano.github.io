@@ -192,7 +192,7 @@ Device data (exact copy):
   - `six certificate cards in order`: the `.cert h2` texts are ["CompTIA A+","CompTIA Network+","National Certificate: IT / System Development, NQF Level 5","CIW Web Design Specialist","CIW Web Foundation Associate","CIW E-Commerce Specialist"].
   - `studying labels`: exactly 2 `.studying` labels, on the first two cards, with the text "Studying". The A+ card shows "Planned for 2026". The issuer on the NQF card is "CTU Training Solutions, Potchefstroom" and the year is "2022". The CIW years are 2021, 2020 and 2020.
   - `cert note`: `.note` reads "Two still in progress."
-  - `three projects`: the `h2` texts are ["WinLog","React To-Do App","Movie Store App"]. The meta texts are ["2025 · Personal project","2025 · Personal project","2021 · Group project at college"]. Each `.ph` starts with "Placeholder". WinLog and To-Do each have a link with the text "View the code on GitHub" whose href starts with `https://github.com/ommaanotech-sys`. Movie Store has no link.
+  - `three projects`: the `h2` texts are ["WinLog","React To-Do App","Movie Store App"]. The meta texts are ["2025 · Personal project","2025 · Personal project","2021 · Group project at college"]. Each `.ph` starts with "Placeholder". WinLog and To-Do each have a link with the text "View the code on GitHub" whose href starts with `https://github.com/ommaano`. Movie Store has no link.
   - `projects note`: `.note` reads "Side projects, built to learn."
   - `columns`: at 1440 there are 3 distinct card `offsetLeft` values on both pages. At 390 there's 1.
 - [ ] **Step 2: Run** and expect a FAIL.
@@ -201,7 +201,7 @@ Device data (exact copy):
     - WinLog: "A daily wins tracker. React, Supabase, an AI model API and Recharts."
     - To-Do: "A task list I built while learning React hooks."
     - Movie Store: "A web app on top of a SQL database for a movie store."
-  - The exact WinLog and To-Do repo URLs are in the old site (`grep -o 'github.com/ommaanotech-sys[^"]*' /home/user/portfolio-site/index.html`).
+  - The exact WinLog and To-Do repo URLs are in the old site (`grep -o 'github.com/ommaano[^"]*' /home/user/portfolio-site/index.html`).
 - [ ] **Step 4: Run** `node --test tests/`. Expected: PASS.
 - [ ] **Step 5: Commit:** `feat: certificates and projects pages`
 
@@ -217,7 +217,7 @@ Device data (exact copy):
   - On failure, it selects the `[data-ct=e]` text and shows "Press Ctrl+C to copy" in `#copyStatus` (`aria-live="polite"`).
 
 - [ ] **Step 1: Write the failing tests:**
-  - `copy`: `h1` reads "Get in touch". The paragraph reads "I’m looking for a junior IT support, helpdesk or network support role." The `.note` reads "Happy to talk." The GitHub link text is "github.com/ommaanotech-sys", and "Johannesburg" is present.
+  - `copy`: `h1` reads "Get in touch". The paragraph reads "I’m looking for a junior IT support, helpdesk or network support role." The `.note` reads "Happy to talk." The GitHub link text is "github.com/ommaano", and "Johannesburg" is present.
   - `email shown from __ct`: `[data-ct=e]` text equals `window.__ct.e`, and the `mailto:` href equals `'mailto:'+__ct.e`.
   - `copy works`: grant `clipboard-read`/`clipboard-write` and click `#copyEmail`. The clipboard equals `__ct.e`, and the button reads "Copied". After 2100 ms it reads "Copy email".
   - `copy fallback`: override `navigator.clipboard.writeText` to reject. After the click, `#copyStatus` reads "Press Ctrl+C to copy" and `getSelection().toString()` equals `__ct.e`.

@@ -18,7 +18,7 @@ test('three projects',async()=>{const {page,ctx,errors}=await openPage(browser,s
   assert.deepStrictEqual(await txt(page,'.project .meta'),['2025 · Personal project','2025 · Personal project','2021 · Group project at college']);
   assert.deepStrictEqual(await txt(page,'.project .desc'),['A daily wins tracker. React, Supabase, an AI model API and Recharts.','A task list I built while learning React hooks.','A web app on top of a SQL database for a movie store.']);
   for(const t of await txt(page,'.project .ph'))assert.match(t,/^Placeholder/);
-  assert.deepStrictEqual(await page.$$eval('.project',p=>p.map(x=>{const a=x.querySelector('a.code');return a?[a.textContent.trim(),a.href]:null;})),[['View the code on GitHub','https://github.com/ommaanotech-sys/winlog'],null,null]);
+  assert.deepStrictEqual(await page.$$eval('.project',p=>p.map(x=>{const a=x.querySelector('a.code');return a?[a.textContent.trim(),a.href]:null;})),[['View the code on GitHub','https://github.com/ommaano/winlog'],null,null]);
   assert.deepStrictEqual(errors,[]);await ctx.close();});
 test('projects note',async()=>{const {page,ctx}=await openPage(browser,srv.url+'projects.html');assert.deepStrictEqual(await txt(page,'.paper .hand'),['Side projects, built to learn.']);await ctx.close();});
 test('columns',async()=>{for(const [f,sel] of [['certificates.html','.cert'],['projects.html','.project']])for(const [w,n] of [[1440,3],[390,1],[360,1]]){const {page,ctx}=await openPage(browser,srv.url+f,{width:w,height:900});
