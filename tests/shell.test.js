@@ -19,3 +19,8 @@ test('reduced motion turns off transitions',async()=>{const {page,ctx}=await ope
 test('current tab is fully visible in the phone tab row',async()=>{for(const p of ['projects.html','contact.html']){const {page,ctx}=await openPage(browser,srv.url+p,{width:360,height:740});await page.waitForTimeout(200);
   const r=await page.evaluate(()=>{const n=document.querySelector('nav.tabs').getBoundingClientRect(),t=document.querySelector('nav.tabs [aria-current]').getBoundingClientRect();return {nl:n.left,nr:n.right,tl:t.left,tr:t.right};});
   assert.ok(r.tl>=r.nl-1&&r.tr<=r.nr+1,p+' '+JSON.stringify(r));await ctx.close();}});
+test('monochrome: no coloured text, fills or borders on any page',async()=>{for(const p of PAGES)for(const dark of [false,true]){const {page,ctx}=await openPage(browser,srv.url+p);
+  if(dark){await page.evaluate(()=>{localStorage.setItem('om-panel','dark');});await page.reload();}
+  const bad=await page.evaluate(()=>{const sat=c=>{const m=c.match(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?/);if(!m||(m[4]!==undefined&&+m[4]===0))return 0;const v=[+m[1],+m[2],+m[3]];return Math.max(...v)-Math.min(...v);};
+    return [...document.querySelectorAll('body *')].filter(e=>!e.closest('svg,.desk-props,img,video')&&e.getClientRects().length).flatMap(e=>{const cs=getComputedStyle(e);return ['color','backgroundColor','borderTopColor','outlineColor'].filter(k=>sat(cs[k])>40).map(k=>e.tagName+'.'+e.className+' '+k+' '+cs[k]);});});
+  assert.deepStrictEqual(bad,[],p+(dark?' dark':''));await ctx.close();}});

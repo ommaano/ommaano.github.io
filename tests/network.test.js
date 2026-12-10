@@ -22,7 +22,7 @@ test('clicking a device swaps the card',async()=>{const {page,ctx}=await open();
     assert.strictEqual(await page.$eval('.dev-ip',e=>e.hidden),id==='internet',id+' ip hidden');}await ctx.close();});
 test('keyboard works',async()=>{const {page,ctx}=await open();await page.focus('.dev[data-dev=switch]');await page.keyboard.press('Enter');
   assert.strictEqual((await card(page))[0],'Switch');
-  await page.keyboard.press('Tab');const oc=await page.evaluate(()=>getComputedStyle(document.activeElement).outlineColor);assert.strictEqual(oc,'rgb(236, 70, 36)');await ctx.close();});
+  await page.keyboard.press('Tab');const oc=await page.evaluate(()=>getComputedStyle(document.activeElement).outlineColor);assert.strictEqual(oc,'rgb(34, 42, 42)');await ctx.close();});
 test('selected device turns iron',async()=>{const {page,ctx}=await open();assert.strictEqual(await page.$eval('.dev[aria-pressed=true]',e=>getComputedStyle(e).backgroundColor),'rgb(34, 42, 42)');await ctx.close();});
 test('phone layout',async()=>{for(const w of [390,360]){const {page,ctx}=await open({width:w,height:800});
   const r=await page.evaluate(()=>{const L=['pcs','printer','server','ap'].map(i=>Math.round(document.querySelector(`.dev[data-dev=${i}]`).getBoundingClientRect().left));return {cols:new Set(L).size,cardTop:document.querySelector('.dev-card').getBoundingClientRect().top,diaBottom:document.querySelector('.diagram').getBoundingClientRect().bottom,ov:document.documentElement.scrollWidth<=document.documentElement.clientWidth};});

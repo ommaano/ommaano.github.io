@@ -1,0 +1,12 @@
+/* Monochrome: accents removed. Only Iron, Cream and neutral greys. Photos keep their own colours. */
+:root{--aqua:#d0c8b3;--heat:#b9b19c;--rust:var(--ink);--teal:var(--aqua);--yellow:var(--heat);--magenta:var(--ink);--cta:var(--heat);--slate:var(--ink)}
+/* the HUD panel is always dark, so its accents are light greys */
+.hud{--rust:#e2dac2;--heat:#b9b19c;--aqua:#8c8676}
+.hud .hud-red{color:#e2dac2}
+.hud-fill{background:#e2dac2;color:#222a2a}
+/* drawn props, stickers and the theme icons: no colour */
+.desk-props,.stk,.hud-sq{filter:grayscale(1)}
+.gv-nav:hover,.gv-x:hover{background:#b9b19c}
+.g-open:focus-visible{outline-color:var(--ink)}
+:root[data-panel]{--slate:var(--ink)}
+.g-open img{filter:grayscale(1)}
