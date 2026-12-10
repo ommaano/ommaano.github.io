@@ -198,7 +198,7 @@ Device data (exact copy):
 - [ ] **Step 2: Run** and expect a FAIL.
 - [ ] **Step 3: Build both pages.**
   - The project descriptions are exact:
-    - WinLog: "A daily wins tracker. React, Supabase, the Claude API and Recharts."
+    - WinLog: "A daily wins tracker. React, Supabase, an AI model API and Recharts."
     - To-Do: "A task list I built while learning React hooks."
     - Movie Store: "A web app on top of a SQL database for a movie store."
   - The exact WinLog and To-Do repo URLs are in the old site (`grep -o 'github.com/ommaanotech-sys[^"]*' /home/user/portfolio-site/index.html`).

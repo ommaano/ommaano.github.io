@@ -56,8 +56,8 @@ Studying         CompTIA A+, CompTIA Network+
 Certified        CIW Web Foundation, CIW Web Design, CIW E-Commerce,
                  NQF 5 IT / System Development
 Hobby projects   HTML, CSS, JavaScript, React, SQL, Supabase`,
-projects:`WinLog            Daily wins tracker with a coaching note from the Claude API.
-                  React, Supabase, Claude API, Recharts · 2025
+projects:`WinLog            Daily wins tracker with a coaching note from an AI model.
+                  React, Supabase, an AI API, Recharts · 2025
                   github.com/ommaanotech-sys/winlog
 React To-Do App   A task list I built to learn React hooks · 2025
 Movie Store App   Group project on a SQL database · 2021`,
@@ -506,7 +506,7 @@ function start(opts){
  const OPEN={term:()=>{if(!T.started){T.started=true;tp('Microsoft Windows [Version 10.0.26100.2605]');tp('(c) Microsoft Corporation. All rights reserved.');tp('');tp('Type HELP to see what this terminal can do.','dim');tp('');setPrompt();}setTimeout(()=>tIn.focus({preventScroll:true}),60);},files:()=>xRender()};
  const CLOSE={music:()=>mpStop(),term:()=>{if(T.job)T.job.stop=true;tOut.innerHTML='';T.started=false;T.cwd=[...HOME];},note:()=>{NP.path=null;}};
  cmdEl.addEventListener('click',()=>{if(!getSelection().toString()&&!tLn.hidden)tIn.focus({preventScroll:true});});
- const HOSTS={'localhost':['127.0.0.1',128,0],'127.0.0.1':['127.0.0.1',128,0],'ws-24':['192.168.1.124',128,0],'192.168.1.124':['192.168.1.124',128,0],'gw-01':['192.168.1.1',64,0],'router':['192.168.1.1',64,0],'192.168.1.1':['192.168.1.1',64,0],'srv-01':['192.168.1.10',128,0],'192.168.1.10':['192.168.1.10',128,0],'ommano.vercel.app':['76.76.21.21',54,19],'vercel.com':['76.76.21.21',54,19],'google.com':['142.250.180.14',117,24],'www.google.com':['142.250.180.4',117,24],'8.8.8.8':['8.8.8.8',117,22],'1.1.1.1':['1.1.1.1',58,11],'cloudflare.com':['104.16.132.229',58,12],'github.com':['140.82.121.3',50,168],'anthropic.com':['160.79.104.10',52,190],'claude.ai':['160.79.104.10',52,190]};
+ const HOSTS={'localhost':['127.0.0.1',128,0],'127.0.0.1':['127.0.0.1',128,0],'ws-24':['192.168.1.124',128,0],'192.168.1.124':['192.168.1.124',128,0],'gw-01':['192.168.1.1',64,0],'router':['192.168.1.1',64,0],'192.168.1.1':['192.168.1.1',64,0],'srv-01':['192.168.1.10',128,0],'192.168.1.10':['192.168.1.10',128,0],'ommano.vercel.app':['76.76.21.21',54,19],'vercel.com':['76.76.21.21',54,19],'google.com':['142.250.180.14',117,24],'www.google.com':['142.250.180.4',117,24],'8.8.8.8':['8.8.8.8',117,22],'1.1.1.1':['1.1.1.1',58,11],'cloudflare.com':['104.16.132.229',58,12],'github.com':['140.82.121.3',50,168]};
  const NAMES={'192.168.1.1':'gw-01','192.168.1.10':'srv-01','192.168.1.124':'ws-24'};
  const look=h=>{h=(h||'').toLowerCase();if(HOSTS[h])return{ip:HOSTS[h][0],ttl:HOSTS[h][1],ms:HOSTS[h][2],name:/[a-z]/.test(h)&&h!=='localhost'?h:null};
   const m=h.match(/^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/);if(m&&m.slice(1).every(x=>+x<256)){if(h.startsWith('192.168.1.'))return{ip:h,dead:true};return{ip:h,ttl:55,ms:38};}return null;};
