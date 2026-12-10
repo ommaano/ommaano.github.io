@@ -1,0 +1,43 @@
+/* PALETTE: Iron Core, Industrial Aqua, Rust Signal, Heat Marker, Architectural Cream */
+:root{--iron:#222a2a;--aqua:#4fbbbc;--rust:#ec4624;--heat:#f39120;--acream:#e2dac2;
+ --ink:#222a2a;--line:#222a2a;--ink-rgb:34,42,42;--body:#3a4242;--muted:#5d6463;
+ --paper:#e2dac2;--card:#e8e1cc;--bar:#d6cdb2;--desk:#c9c1ad;
+ --teal:var(--aqua);--yellow:var(--heat);--magenta:var(--rust);--cta:var(--heat);--slate:#2f6f70}
+:root[data-panel=dark]{--ink:#e2dac2;--line:#e2dac2;--ink-rgb:226,218,194;--body:#cfc8b2;--muted:#9c978a;
+ --paper:#222a2a;--card:#283131;--bar:#323c3c;--desk:#141818;--slate:#7fd0d1}
+@media (prefers-color-scheme:dark){:root[data-panel=auto]{--ink:#e2dac2;--line:#e2dac2;--ink-rgb:226,218,194;--body:#cfc8b2;--muted:#9c978a;
+ --paper:#222a2a;--card:#283131;--bar:#323c3c;--desk:#141818;--slate:#7fd0d1}}
+
+/* main button: Heat Marker with Iron text */
+.btn-cta{background:var(--heat);color:var(--iron);border-color:var(--iron)}
+/* Rust Signal: big shapes and lines only (too low-contrast behind small text) */
+.label::after,.dbl,.vdiv{background:var(--rust)}
+.foot{background:linear-gradient(var(--rust),var(--rust)) top/100% 4px no-repeat}
+.big{text-shadow:1px 1px 0 var(--rust),2px 2px 0 var(--rust),3px 3px 0 var(--rust),4px 4px 0 var(--rust),5px 5px 0 var(--iron),6px 6px 0 var(--iron),7px 7px 0 var(--iron)}
+:root[data-panel=dark] .big{text-shadow:1px 1px 0 var(--rust),2px 2px 0 var(--rust),3px 3px 0 var(--rust),4px 4px 0 var(--rust),5px 5px 0 #0c0f0f,6px 6px 0 #0c0f0f,7px 7px 0 #0c0f0f}
+.masthead{border-bottom-color:var(--line)}
+/* title bars */
+.profile-card .win-bar,.dev-card .win-bar{background:var(--heat)!important;color:var(--iron)}
+.news-win .win-bar,.net-map .win-bar,.player .win-bar{background:var(--aqua)!important;color:var(--iron)}
+/* chips: Rust is kept off text, so the third chip is Iron with cream text */
+.chip{font-size:17px}
+.chips>.chip:nth-child(1){background:var(--aqua);color:var(--iron)}
+.chips>.chip:nth-child(2){background:var(--heat);color:var(--iron)}
+.chips>.chip:nth-child(3){background:var(--iron);color:var(--acream)}
+.chips>.chip:nth-child(4){background:var(--card)}
+/* badges: Iron chip with a coloured topic square */
+.badge{background:var(--iron);color:var(--acream);border-color:var(--iron);display:inline-flex;gap:6px;align-items:center}
+.badge::before{content:"";width:8px;height:8px;background:var(--heat);flex:none}
+.news-row[data-topic=security] .badge::before{background:var(--rust)}
+.news-row[data-topic=windows] .badge::before{background:var(--aqua)}
+:root[data-panel=dark] .badge{background:var(--acream);color:var(--iron);border-color:var(--acream)}
+.sticker{background-color:var(--heat);color:var(--iron)}
+.news-row a:hover{background:var(--heat);color:var(--iron)}
+.topnav .ftab:hover{background:var(--heat);color:var(--iron)}
+/* focus ring + player accents */
+a:focus-visible,button:focus-visible,.seg button:focus-visible{outline-color:var(--rust)}
+.p-play{background:var(--heat)!important}
+.p-screen{border-color:var(--iron)}
+.news-row[data-topic] .badge{background:var(--iron);color:var(--acream);border-color:var(--iron)}
+:root[data-panel=dark] .news-row[data-topic] .badge{background:var(--acream);color:var(--iron);border-color:var(--acream)}
+@media (prefers-color-scheme:dark){:root[data-panel=auto] .badge,:root[data-panel=auto] .news-row[data-topic] .badge{background:var(--acream);color:var(--iron);border-color:var(--acream)}}

@@ -1,0 +1,49 @@
+/* MORE DEPTH + REAL SURFACE (preview) */
+:root{--slab:1px 1px 0 #3b3936,2px 2px 0 #383634,3px 3px 0 #363431,4px 4px 0 #33312f,5px 5px 0 #302f2c,6px 6px 0 #2e2c2a,7px 7px 0 #2b2927,8px 8px 0 #282725,9px 9px 0 #262422,10px 10px 0 #232220,11px 11px 0 #211f1d,12px 12px 0 #1e1d1b,13px 13px 0 #1b1a18,14px 14px 0 #191716,15px 15px 0 #161513,16px 16px 0 #131211,17px 17px 0 #11100e,18px 18px 0 #0e0d0c;--blk-l:1px 1px 0 #3b3936,2px 2px 0 #373533,3px 3px 0 #34322f,4px 4px 0 #302e2c,5px 5px 0 #2c2a28,6px 6px 0 #282725,7px 7px 0 #252321,8px 8px 0 #21201e,9px 9px 0 #1d1c1a,10px 10px 0 #191817,11px 11px 0 #161513,12px 12px 0 #121110;--blk-m:1px 1px 0 #3b3936,2px 2px 0 #363431,3px 3px 0 #302e2c,4px 4px 0 #2b2927,5px 5px 0 #252422,6px 6px 0 #201f1d,7px 7px 0 #1a1918,8px 8px 0 #151413;--blk-s:1px 1px 0 #3b3936,2px 2px 0 #33312e,3px 3px 0 #2a2927,4px 4px 0 #222120,5px 5px 0 #1a1918;
+ --amb-xl:40px 56px 70px rgba(0,0,0,.42),12px 18px 18px rgba(0,0,0,.30);--amb-l:22px 30px 34px rgba(0,0,0,.26),6px 10px 10px rgba(0,0,0,.18);--amb-s:10px 14px 14px rgba(0,0,0,.22)}
+:root[data-panel=dark]{--slab:1px 1px 0 #6a655d,2px 2px 0 #656059,3px 3px 0 #605b54,4px 4px 0 #5b5750,5px 5px 0 #56524b,6px 6px 0 #514d47,7px 7px 0 #4c4843,8px 8px 0 #47433e,9px 9px 0 #423e3a,10px 10px 0 #3c3a35,11px 11px 0 #373531,12px 12px 0 #32302c,13px 13px 0 #2d2b28,14px 14px 0 #282624,15px 15px 0 #23211f,16px 16px 0 #1e1d1b,17px 17px 0 #191816,18px 18px 0 #141312;--blk-l:1px 1px 0 #6a655d,2px 2px 0 #635e57,3px 3px 0 #5b5750,4px 4px 0 #54504a,5px 5px 0 #4d4944,6px 6px 0 #45423d,7px 7px 0 #3e3b37,8px 8px 0 #363430,9px 9px 0 #2f2d2a,10px 10px 0 #282624,11px 11px 0 #201f1d,12px 12px 0 #191817;--blk-m:1px 1px 0 #6a655d,2px 2px 0 #5f5a53,3px 3px 0 #54504a,4px 4px 0 #494540,5px 5px 0 #3d3b36,6px 6px 0 #32302c,7px 7px 0 #272623,8px 8px 0 #1c1b19;--blk-s:1px 1px 0 #6a655d,2px 2px 0 #58544d,3px 3px 0 #46423e,4px 4px 0 #34312e,5px 5px 0 #22201e;
+ --amb-xl:40px 56px 70px rgba(0,0,0,.75),12px 18px 18px rgba(0,0,0,.6);--amb-l:22px 30px 34px rgba(0,0,0,.6),6px 10px 10px rgba(0,0,0,.45);--amb-s:10px 14px 14px rgba(0,0,0,.5)}
+@media (prefers-color-scheme:dark){:root[data-panel=auto]{--slab:1px 1px 0 #6a655d,2px 2px 0 #656059,3px 3px 0 #605b54,4px 4px 0 #5b5750,5px 5px 0 #56524b,6px 6px 0 #514d47,7px 7px 0 #4c4843,8px 8px 0 #47433e,9px 9px 0 #423e3a,10px 10px 0 #3c3a35,11px 11px 0 #373531,12px 12px 0 #32302c,13px 13px 0 #2d2b28,14px 14px 0 #282624,15px 15px 0 #23211f,16px 16px 0 #1e1d1b,17px 17px 0 #191816,18px 18px 0 #141312;--blk-l:1px 1px 0 #6a655d,2px 2px 0 #635e57,3px 3px 0 #5b5750,4px 4px 0 #54504a,5px 5px 0 #4d4944,6px 6px 0 #45423d,7px 7px 0 #3e3b37,8px 8px 0 #363430,9px 9px 0 #2f2d2a,10px 10px 0 #282624,11px 11px 0 #201f1d,12px 12px 0 #191817;--blk-m:1px 1px 0 #6a655d,2px 2px 0 #5f5a53,3px 3px 0 #54504a,4px 4px 0 #494540,5px 5px 0 #3d3b36,6px 6px 0 #32302c,7px 7px 0 #272623,8px 8px 0 #1c1b19;--blk-s:1px 1px 0 #6a655d,2px 2px 0 #58544d,3px 3px 0 #46423e,4px 4px 0 #34312e,5px 5px 0 #22201e;
+ --amb-xl:40px 56px 70px rgba(0,0,0,.75),12px 18px 18px rgba(0,0,0,.6);--amb-l:22px 30px 34px rgba(0,0,0,.6),6px 10px 10px rgba(0,0,0,.45);--amb-s:10px 14px 14px rgba(0,0,0,.5)}}
+
+/* real concrete desk, lit from the top-left, darker toward the corners */
+body{background:
+  radial-gradient(140% 100% at 18% -10%,rgba(255,248,235,.32),transparent 55%),
+  radial-gradient(120% 120% at 50% 40%,transparent 55%,rgba(0,0,0,.38) 100%),
+  url(../img/concrete-light.jpg) 0 0/768px 768px,#bdb6aa;background-blend-mode:normal}
+:root[data-panel=dark] body{background:
+  radial-gradient(140% 100% at 18% -10%,rgba(255,240,220,.10),transparent 55%),
+  radial-gradient(120% 120% at 50% 40%,transparent 50%,rgba(0,0,0,.6) 100%),
+  url(../img/concrete-dark.jpg) 0 0/768px 768px,#3a3835}
+@media (prefers-color-scheme:dark){:root[data-panel=auto] body{background:
+  radial-gradient(140% 100% at 18% -10%,rgba(255,240,220,.10),transparent 55%),
+  radial-gradient(120% 120% at 50% 40%,transparent 50%,rgba(0,0,0,.6) 100%),
+  url(../img/concrete-dark.jpg) 0 0/768px 768px,#3a3835}}
+.file{padding-top:56px;padding-bottom:90px}
+
+/* the page: a thick slab of card, shaded sides, contact + ambient shadow on the concrete */
+.sheet{box-shadow:var(--slab),var(--amb-xl)}
+.sheet{background-image:linear-gradient(135deg,rgba(255,255,255,.22),transparent 40%,rgba(0,0,0,.06))}
+
+/* blocks sit higher off the page */
+.win{box-shadow:var(--blk-l),var(--amb-l)}
+.btn-cta,.more-link{box-shadow:var(--blk-m),var(--amb-s),inset 0 3px 0 var(--hi),inset 0 -4px 0 var(--lo)}
+.btn-cta:hover,.more-link:hover{transform:translate(-3px,-3px);box-shadow:var(--blk-l),var(--amb-l),inset 0 3px 0 var(--hi),inset 0 -4px 0 var(--lo)}
+.btn-cta:active,.more-link:active{transform:translate(8px,8px);box-shadow:0 0 0 transparent,inset 0 4px 0 var(--lo)}
+.seg{box-shadow:var(--blk-m),var(--amb-s)}
+.chips{box-shadow:var(--blk-m),var(--amb-l)}
+.profile-card img{box-shadow:var(--blk-s),var(--amb-s)}
+.dev{box-shadow:var(--blk-s),var(--amb-s),inset 0 3px 0 var(--hi),inset 0 -3px 0 var(--lo)}
+.dev[aria-pressed=true]{transform:translate(5px,5px);box-shadow:inset 3px 3px 0 rgba(0,0,0,.4)}
+.sticker{box-shadow:1px 1px 0 #3b3936,2px 2px 0 #33322f,3px 3px 0 #2c2a28,4px 4px 0 #242321,5px 5px 0 #1d1b1a,6px 6px 0 #151413,var(--amb-l)}
+.topnav .ftab[aria-current=page]{transform:translateY(-6px);box-shadow:5px 0 0 #151413,inset 0 3px 0 rgba(255,255,255,.2)}
+.news-row a:hover{box-shadow:var(--blk-s),var(--amb-s);background:var(--yellow)}
+
+/* 3D tilt on hover (set by js/tilt.js) */
+.tilt{transform:perspective(1100px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .25s ease-out;will-change:transform}
+
+@media (max-width:760px){
+ .file{padding-top:0;padding-bottom:0}
+ .sheet{box-shadow:none;background-image:none}
+ .win{box-shadow:var(--blk-m),var(--amb-s)}
+}

@@ -1,0 +1,18 @@
+/* Inner pages (experience, certificates, projects) in the retro + palette look */
+.topnav .ftab[aria-current=page],.topnav .ftab[aria-current=page]:first-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.paper .tape{display:none}
+.deck>*{transform:none!important}
+.cert{border:3px solid var(--line);border-top-width:12px;border-radius:0;background:var(--card);box-shadow:6px 6px 0 var(--line)}
+.deck>:nth-child(3n+1){border-top-color:var(--heat)}
+.deck>:nth-child(3n+2){border-top-color:var(--aqua)}
+.deck>:nth-child(3n){border-top-color:var(--rust)}
+.cert h2{font:400 18px/1.25 var(--heavy,'Archivo Black',sans-serif);text-transform:uppercase;letter-spacing:.01em;color:var(--ink)}
+.cert .issuer{color:var(--body)}
+.when,.meta,.dates{font-family:var(--mono);color:var(--ink);letter-spacing:.04em;text-transform:uppercase}
+.studying{border:0;border-radius:0;background:var(--ink);color:var(--paper);padding:6px 9px 5px;font:400 11px/1 var(--px,monospace);text-transform:uppercase;letter-spacing:.06em}
+.ph{border:2px dashed var(--line);border-radius:0;transform:none!important;background:repeating-linear-gradient(-45deg,transparent 0 10px,rgba(var(--ink-rgb),.05) 10px 20px)}
+.ph b{font-family:var(--heavy,'Archivo Black',sans-serif);text-transform:uppercase;font-weight:400;letter-spacing:.02em}
+.job-main h2.role,.project h2{font-family:var(--heavy,'Archivo Black',sans-serif);font-weight:400;text-transform:uppercase;letter-spacing:.01em}
+.job-main h3{font-weight:700;color:var(--ink)}
+.project .code,.paper a.code{color:var(--ink);text-decoration-color:var(--rust);text-decoration-thickness:2px;text-underline-offset:3px}
+@media (max-width:760px){.cert{box-shadow:4px 4px 0 var(--line)}}

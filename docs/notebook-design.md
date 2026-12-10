@@ -46,3 +46,16 @@ The page reads like a technician's notebook. It has cream paper, ruled lines and
 
 ## Build
 A plain HTML/CSS/JS page with no framework, the same as the current site. It reuses the existing images and the Windows intro from /home/user/portfolio-site/.
+
+## Redesign: retro panels + palette (December 2026)
+
+Approved step by step in chat, from previews.
+
+- **Shell:** traditional top nav with folder tabs (Experience, Network, Certificates, Projects, News, Gallery, Contact). Light/Dark/Auto panel switch saved in localStorage `om-panel`.
+- **Look:** neo-brutalist 3D blocks on a generated concrete desk. Palette: Iron Core #222A2A, Industrial Aqua #4FBBBC, Rust Signal #EC4624, Heat Marker #F39120, Architectural Cream #E2DAC2. Rust is never behind small text (tested).
+- **Fonts:** Schibsted Grotesk, DM Mono, Kalam, Pixelify Sans, Silkscreen, Archivo Black.
+- **Home:** HUD title card (types in once per visit), profile + user-profile window, skill chips, news widget, gallery strip (4 pictures), vinyl stickers, desk props at 1360px and wider.
+- **News page:** sample rows until the daily feed is set up (hosting still to decide).
+- **Gallery page:** moodboard of 7 inspiration pictures by other designers, labelled "Inspiration only · not my work". Viewer with arrow keys and Esc.
+- **Music:** YouTube player bar, nothing loads until play, video stays visible while playing. Playlist ID still to add (`js/player-yt.js`, `PLAYLIST_ID`).
+- **Unchanged:** Windows intro (PC, first visit), contact obfuscation in `js/ct.js`.

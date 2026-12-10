@@ -1,5 +1,5 @@
 const {startServer}=require('./server');
-const PAGES=['index.html','experience.html','network.html','certificates.html','projects.html','contact.html'];
+const PAGES=['index.html','experience.html','network.html','certificates.html','projects.html','news.html','gallery.html','contact.html'];
 async function openPage(browser,url,{width=1440,height=900,seenIntro=true,reducedMotion=false,js=true,device=null}={}){
   const ctx=await browser.newContext(device?{...device,javaScriptEnabled:js,reducedMotion:reducedMotion?'reduce':'no-preference'}:{viewport:{width,height},javaScriptEnabled:js,reducedMotion:reducedMotion?'reduce':'no-preference'});
   if(seenIntro)await ctx.addInitScript(()=>{try{sessionStorage.setItem('om-intro','1')}catch(e){}});

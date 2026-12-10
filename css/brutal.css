@@ -1,0 +1,68 @@
+/* NEO-BRUTALIST PLAY LAYER (preview) — on top of retro.css
+   thick strokes, square corners, hard solid shadows, flat accent blocks.
+   No green. Orange stays for primary buttons only; active states stay ink. */
+:root{--teal:#00c2cb;--magenta:#ff3fd2;--yellow:#ffd400;--hard:6px 6px 0 var(--line);--hard-s:4px 4px 0 var(--line);--heavy:"Archivo Black","Schibsted Grotesk",sans-serif;
+ --paper:#f5f0e1;--card:#f5f0e1;--bar:#e9e2cf;--desk:#ece5d3}
+:root[data-panel=dark]{--paper:#141416;--card:#1c1c1f;--bar:#2c2c2f;--desk:#0a0a0b}
+@media (prefers-color-scheme:dark){:root[data-panel=auto]{--paper:#141416;--card:#1c1c1f;--bar:#2c2c2f;--desk:#0a0a0b}}
+body{background-image:none}
+/* sheet: no ruler, heavy frame */
+.sheet{border:4px solid var(--line);box-shadow:10px 10px 0 var(--line)}
+.sheet::after{display:none}
+.file{padding-bottom:40px}
+/* type: heavy grotesk headlines */
+h1,.big,.dev-card .dev-name{font-family:var(--heavy);font-weight:400;letter-spacing:-.02em;text-transform:uppercase}
+.big{font-size:clamp(46px,7vw,92px);line-height:.9}
+h1{line-height:1}
+.cover-grid h1{font-size:clamp(28px,2.9vw,38px)}
+.label{font-size:15px}
+.label::after{height:4px;background:var(--line);opacity:1}
+.dbl{height:4px;background:var(--line);opacity:1}
+.foot{background:linear-gradient(var(--line),var(--line)) top/100% 4px no-repeat}
+/* windows: square, thick, hard shadow, flat colour title bars */
+.win{border:3px solid var(--line);border-radius:0;box-shadow:var(--hard)}
+.win::after{display:none}
+.win-bar,.win-bar.dith{border-radius:0;background:var(--yellow)!important;color:#222a2a;border-bottom:3px solid var(--line);font-size:13px}
+.win-body{border-radius:0;box-shadow:none}
+.win-x{border-radius:0;border-width:2px;border-color:#222a2a;background:#f5f0e1;color:#222a2a}
+.net-map .win-bar{background:var(--teal)!important}
+.dev-card .win-bar{background:var(--magenta)!important}
+.news-win .win-bar{background:var(--teal)!important}
+/* buttons + controls: square, hard shadow, press-in */
+.btn-cta,.more-link{border:3px solid #222a2a;border-radius:0;box-shadow:var(--hard-s);transition:transform .08s,box-shadow .08s}
+.btn-cta:hover,.more-link:hover{outline:0;transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--line)}
+.btn-cta:active,.more-link:active{transform:translate(4px,4px);box-shadow:0 0 0 var(--line)}
+.seg{border:3px solid var(--line);border-radius:0;box-shadow:var(--hard-s)}
+.seg button{border-right-width:3px}
+.topnav .ftab,.topnav .ftab:first-child{border:3px solid var(--line);border-radius:0;background:var(--card);margin-bottom:-3px}
+.topnav .ftab:hover{background:var(--yellow);color:#222a2a}
+.masthead{border-bottom:4px solid var(--line)}
+/* profile rows + fields */
+.profile-card dd,.contact-win .facts dd,.field{border-radius:0;border-width:3px}
+.profile-card img{border:3px solid var(--line);border-radius:0;box-shadow:var(--hard-s)}
+/* chips: square blocks, flat accents */
+.chips{border:3px solid var(--line);border-radius:0;box-shadow:var(--hard-s)}
+.chip{border-right-width:3px;font:400 15px/1 var(--heavy);text-transform:uppercase;letter-spacing:-.01em}
+.chips>.chip:nth-child(1){background:var(--teal);color:#222a2a}
+.chips>.chip:nth-child(2){background:var(--yellow);color:#222a2a}
+.chips>.chip:nth-child(3){background:var(--magenta);color:#222a2a}
+@media (max-width:760px){.chip{border-bottom-width:3px}}
+/* badges: flat colour blocks by topic */
+.badge{border-radius:0;border:2px solid #222a2a;padding:3px 6px;color:#222a2a;background:var(--yellow)}
+.news-row[data-topic=security] .badge,.badge.t-security{background:var(--magenta)}
+.news-row[data-topic=windows] .badge,.badge.t-windows{background:var(--teal)}
+.news-row[data-topic=networking] .badge,.badge.t-networking{background:var(--yellow)}
+.news-list{border-top-width:3px}
+.news-row a{border-bottom:3px solid var(--line)}
+.news-row a:hover{background:var(--yellow);color:#222a2a}
+.nr-title{font:400 18px/1.25 var(--heavy);text-transform:none;letter-spacing:-.01em}
+/* network devices */
+.dev{border-width:3px;box-shadow:var(--hard-s)}
+.dev[aria-pressed=true]{box-shadow:none;transform:translate(4px,4px)}
+/* sticker: tilted, like the "ONE PRIMARY ACTION" stamp */
+section[aria-label="Profile card"]{position:relative}
+.sticker{position:absolute;right:-4px;top:-22px;z-index:3;padding:8px 12px;border:3px solid #222a2a;background:var(--yellow);color:#222a2a;font:400 13px/1.1 var(--heavy);text-transform:uppercase;transform:rotate(6deg);box-shadow:var(--hard-s);max-width:150px;text-align:center}
+.seg button:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--magenta);outline-offset:3px}
+.vdiv{background:var(--line);opacity:1;width:3px}
+@media (max-width:760px){.sheet{box-shadow:none;border-left:0;border-right:0;border-top:0}.file{padding-bottom:0}.sticker{right:0;top:-18px}}
+@media (max-width:760px){.sticker{right:10px}}

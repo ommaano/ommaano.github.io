@@ -12,6 +12,11 @@ test('without JS the contact page has no dead controls',async()=>{let {page,ctx}
   assert.deepStrictEqual(r,{copy:0,email:0,deadLinks:0});await ctx.close();
   ({page,ctx}=await openPage(browser,srv.url+'contact.html'));const v=await page.evaluate(()=>({copy:document.querySelector('.copy-row').getBoundingClientRect().height>0,email:document.querySelector('.email').getBoundingClientRect().height>0,href:document.querySelector('[data-ct=m]').getAttribute('href').startsWith('mailto:')}));
   assert.deepStrictEqual(v,{copy:true,email:true,href:true});await ctx.close();});
-test('cable tags rest tilted with rotate so the swing starts from the resting angle',async()=>{const {page,ctx}=await openPage(browser,srv.url+'index.html');
-  const r=await page.$$eval('.cable .tag',t=>t.map(x=>[getComputedStyle(x).rotate,getComputedStyle(x).transform]));
-  assert.deepStrictEqual(r,[['-1.5deg','none'],['1.5deg','none'],['-1.5deg','none'],['1.5deg','none']]);await ctx.close();});
+test('gallery viewer opens, steps and closes',async()=>{const {page,ctx,errors}=await openPage(browser,srv.url+'gallery.html');
+  assert.strictEqual(await page.locator('.g-grid img').count(),7);await page.click('.g-open >> nth=0');assert.ok(await page.$eval('.g-view',d=>d.open));
+  await page.keyboard.press('ArrowRight');assert.match(await page.textContent('.gv-title'),/\(2\/7\)/);await page.keyboard.press('Escape');assert.ok(!(await page.$eval('.g-view',d=>d.open)));
+  assert.deepStrictEqual(errors,[]);await ctx.close();});
+test('home gallery strip shows 4 and links to the full gallery',async()=>{const {page,ctx}=await openPage(browser,srv.url+'index.html');
+  assert.strictEqual(await page.locator('.gm-grid .g-open').count(),4);assert.strictEqual(await page.getAttribute('.g-mini .more-link','href'),'gallery.html');await ctx.close();});
+test('YouTube loads nothing until play',async()=>{const {page,ctx,requests}=await openPage(browser,srv.url+'index.html');await page.waitForTimeout(500);
+  assert.ok(!requests.some(u=>/youtube/.test(u)),'no youtube requests');await ctx.close();});

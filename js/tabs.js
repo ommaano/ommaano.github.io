@@ -1,3 +1,6 @@
 /* on phones the tabs are a sideways row: bring the open one into view */
 {const n=document.querySelector('nav.tabs'),t=n&&n.querySelector('[aria-current=page]');
-if(t&&n.scrollWidth>n.clientWidth){const over=t.offsetLeft+t.offsetWidth-(n.scrollLeft+n.clientWidth);if(over>0||t.offsetLeft<n.scrollLeft)n.scrollLeft=Math.max(0,t.offsetLeft+t.offsetWidth-n.clientWidth+12);}}
+const fit=()=>{if(!t||n.scrollWidth<=n.clientWidth)return;const nr=n.getBoundingClientRect(),tr=t.getBoundingClientRect();
+let d=0;if(tr.right>nr.right)d=tr.right-nr.right+12;else if(tr.left<nr.left)d=-(nr.left-tr.left+12);
+if(d)n.scrollTo({left:n.scrollLeft+d,behavior:'instant'});};
+fit();if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',fit);}

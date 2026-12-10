@@ -1,0 +1,41 @@
+/* DESK PROPS: real objects around the page on wide screens */
+html,body{overflow-x:clip}
+.file{position:relative}
+.sheet{position:relative;z-index:2}
+.desk-props{display:none}
+@media (min-width:1360px){
+ .desk-props{display:block;position:absolute;inset:0;pointer-events:none;z-index:auto}
+ .prop{position:absolute;display:block;padding:0;margin:0;border:0;background:none;cursor:pointer;pointer-events:auto;z-index:1;
+  transform:rotate(var(--r,0deg));transition:transform .2s ease,filter .2s ease;
+  filter:drop-shadow(2px 3px 1px rgba(0,0,0,.35)) drop-shadow(14px 20px 16px rgba(0,0,0,.32))}
+ .prop-svg{display:block;width:100%;height:auto}
+ .prop:hover{transform:rotate(var(--r,0deg)) translate(-4px,-8px);filter:drop-shadow(3px 5px 2px rgba(0,0,0,.28)) drop-shadow(26px 36px 26px rgba(0,0,0,.30))}
+ .p-floppy{--r:-11deg;width:178px;left:-150px;top:250px}
+ .p-notebook{--r:7deg;width:200px;left:-168px;top:610px}
+ .p-pencil{--r:-32deg;width:230px;left:-150px;top:1000px;cursor:default}
+ .p-pencil:hover{transform:rotate(var(--r))}
+ .p-cassette{--r:9deg;width:236px;right:-186px;top:330px}
+ .p-cable{--r:-8deg;width:270px;right:-200px;top:820px}
+ /* sticky note stuck over the page corner */
+ .p-note{--r:-5deg;z-index:3;left:-96px;top:24px;width:170px;height:158px;padding:26px 18px 0;cursor:default;
+  background:linear-gradient(170deg,#f8c27a,#f3a447 70%,#e99332);color:#222a2a;font:400 22px/1.15 Kalam,"Segoe Print",cursive;
+  clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%);
+  filter:drop-shadow(1px 2px 1px rgba(0,0,0,.25)) drop-shadow(8px 12px 10px rgba(0,0,0,.25))}
+ .p-note::before{content:"";position:absolute;left:0;right:0;top:0;height:22px;background:linear-gradient(rgba(0,0,0,.10),transparent)}
+ .p-note::after{content:"";position:absolute;right:0;bottom:0;width:20px;height:20px;background:linear-gradient(135deg,#c97a22 50%,transparent 50%);opacity:.8}
+ .p-note:hover{transform:rotate(var(--r))}
+ /* warm desk-lamp light from the top-left */
+ .desk-light{position:absolute;left:-420px;top:-260px;width:1500px;height:1300px;pointer-events:none;z-index:6;
+  background:radial-gradient(closest-side,rgba(255,196,120,.30),rgba(255,180,100,.12) 55%,transparent);mix-blend-mode:soft-light}
+ :root[data-panel=dark] .desk-light{background:radial-gradient(closest-side,rgba(255,180,100,.22),rgba(255,160,80,.08) 55%,transparent);mix-blend-mode:screen}
+}
+@media (min-width:1360px) and (prefers-reduced-motion:reduce){.prop{transition:none}.prop:hover{transform:rotate(var(--r))}}
+@media (min-width:1360px){
+ .p-cassette{right:-236px;top:300px}
+ .p-notebook{left:-196px}
+ .p-floppy{left:-168px}
+}
+@media (min-width:1360px) and (max-width:1599px){
+ .p-cassette{right:-200px;width:210px}.p-cable{right:-190px;width:230px}
+ .p-floppy{left:-150px;width:160px}.p-notebook{left:-170px;width:180px}.p-note{left:-60px;width:150px;height:140px;font-size:19px}
+}
