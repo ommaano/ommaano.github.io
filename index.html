@@ -218,13 +218,9 @@
       <section class="win news-win news-mini" aria-label="Latest IT news">
         <div class="win-bar dith"><span>Newswire</span><span class="win-x" aria-hidden="true">✕</span></div>
         <div class="win-body">
-          <p class="sample-note">&gt; Mockup: sample rows.</p>
-          <ul class="news-list">
-            <li class="news-row" data-topic="security"><a href="#" aria-disabled="true" onclick="return false"><span class="nr-meta"><span class="badge">security</span><span class="nr-src">Security site</span><span class="nr-date">Date</span></span><span class="nr-title">Sample headline about a security update</span><span class="nr-go" aria-hidden="true">&#8599;</span></a></li>
-            <li class="news-row" data-topic="windows"><a href="#" aria-disabled="true" onclick="return false"><span class="nr-meta"><span class="badge">windows</span><span class="nr-src">Windows news site</span><span class="nr-date">Date</span></span><span class="nr-title">Sample headline about a Windows change</span><span class="nr-go" aria-hidden="true">&#8599;</span></a></li>
-            <li class="news-row" data-topic="networking"><a href="#" aria-disabled="true" onclick="return false"><span class="nr-meta"><span class="badge">networking</span><span class="nr-src">South African networking site</span><span class="nr-date">Date</span></span><span class="nr-title">Sample headline about local fibre or networks</span><span class="nr-go" aria-hidden="true">&#8599;</span></a></li>
-          </ul>
-          <p class="news-more"><a class="more-link" href="news.html">[ All news ]</a><span class="news-foot">&gt; Updated daily</span></p>
+          <p class="sample-note news-status">&gt; Headlines arrive with the first daily update.</p>
+          <ul class="news-list" data-home></ul>
+          <p class="news-more"><a class="more-link" href="news.html">[ All news ]</a><span class="news-foot news-updated">&gt; Updated daily</span></p>
         </div>
       </section>
       <div class="dbl" aria-hidden="true"></div>
@@ -275,6 +271,7 @@
 <script src="js/panel.js"></script>
 <script src="js/player-yt.js"></script>
 <script src="js/hud.js"></script>
+<script src="js/news.js"></script>
 <script src="js/gallery.js"></script>
 <script>(function(){var c=document.querySelector(".p-cassette"),b=document.querySelector(".player .p-min");if(c&&b)c.addEventListener("click",function(){if(document.querySelector(".player").classList.contains("min"))b.click();});})();</script>
 <script src="js/tilt.js"></script>

@@ -1,0 +1,11 @@
+{
+  "note": "News sources read once a day by scripts/fetch-news.mjs. topic: the tab a headline goes under. match: only keep headlines whose title matches (for mixed sites).",
+  "feeds": [
+    {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "topic": "security"},
+    {"name": "Krebs on Security", "url": "https://krebsonsecurity.com/feed/", "topic": "security"},
+    {"name": "Windows Blog", "url": "https://blogs.windows.com/feed/", "topic": "windows"},
+    {"name": "BleepingComputer", "url": "https://www.bleepingcomputer.com/feed/", "topic": "windows", "match": "\\b(windows|microsoft|patch tuesday|office|outlook|teams)\\b"},
+    {"name": "MyBroadband", "url": "https://mybroadband.co.za/news/feed", "topic": "networking", "match": "\\b(fibre|fiber|network|broadband|wi-?fi|router|isp|5g|lte|internet|outage|load.?shedding)\\b"},
+    {"name": "TechCentral", "url": "https://techcentral.co.za/feed/", "topic": "networking", "match": "\\b(fibre|fiber|network|broadband|wi-?fi|router|isp|5g|internet)\\b"}
+  ]
+}
