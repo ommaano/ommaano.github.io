@@ -1,0 +1,7 @@
+/* logo in the top bar */
+.masthead .logo-link{display:inline-flex;line-height:0;padding:0}
+.logo-link .logo{display:block;filter:drop-shadow(4px 4px 0 rgba(var(--ink-rgb),.45));transition:transform .15s,filter .15s}
+.logo-link:hover .logo{transform:translate(-1px,-1px);filter:drop-shadow(5px 5px 0 rgba(var(--ink-rgb),.5))}
+.logo-link:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+@media (max-width:440px){.logo-link .logo{width:88px;height:44px}}
+@media (prefers-reduced-motion:reduce){.logo-link .logo{transition:none}}
