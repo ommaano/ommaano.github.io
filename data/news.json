@@ -1,61 +1,98 @@
 {
- "updated": "2026-12-10T17:36:47.206Z",
+ "updated": "2026-12-11T20:48:35.818Z",
+ "sources": [
+  "ok   BleepingComputer (windows): 2",
+  "ok   BleepingComputer (networking): 0",
+  "FAIL MyBroadband (networking): HTTP 403",
+  "ok   TechCentral (networking): 0",
+  "ok   BleepingComputer (security): 15",
+  "ok   Krebs on Security (security): 4",
+  "ok   Windows Blog (windows): 7"
+ ],
  "items": [
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Threat hunting with Wazuh: Finding threats that evade detection",
-   "link": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
-   "date": "2026-12-10T17:28:06.000Z"
+   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
+   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+   "date": "2026-12-11T20:16:48.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Fortinet warns of critical FortiManager flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-   "date": "2026-12-10T17:14:11.000Z"
+   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
+   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+   "date": "2026-12-11T19:28:28.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Nestlé confirms cyberattack impacting customer, partner data",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
-   "date": "2026-12-10T14:04:41.000Z"
+   "title": "Czech government shuts down IT systems to contain cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+   "date": "2026-12-11T18:20:25.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "ChatGPT web and Codex are experiencing outages, OpenAI is rolling out a fix",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/chatgpt-web-and-codex-are-experiencing-outages-openai-is-rolling-out-a-fix/",
-   "date": "2026-12-10T12:15:11.000Z"
+   "title": "Unpatched critical orjson Python library flaws allow code execution",
+   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+   "date": "2026-12-11T17:48:35.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Microsoft fixes printing issues triggered by security updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/",
-   "date": "2026-12-10T10:52:26.000Z"
+   "title": "FL Studio tells users 'please update' to fix code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+   "date": "2026-12-11T17:30:58.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
-   "date": "2026-12-10T09:44:22.000Z"
+   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
+   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+   "date": "2026-12-11T17:09:20.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "A new collection of Windows wallpapers, designed for you",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
+   "date": "2026-12-11T17:00:58.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Microsoft confirms Bluetooth issues after December Windows updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-bluetooth-calling-issues-after-december-updates/",
-   "date": "2026-12-10T08:40:20.000Z"
+   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
+   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+   "date": "2026-12-11T15:01:11.000Z"
   },
   {
    "topic": "security",
+   "source": "Krebs on Security",
+   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+   "date": "2026-12-11T13:07:34.000Z"
+  },
+  {
+   "topic": "windows",
    "source": "BleepingComputer",
-   "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-   "date": "2026-12-10T08:01:11.000Z"
+   "title": "Microsoft confirms Windows Hello issues after December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+   "date": "2026-12-11T08:23:15.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+   "date": "2026-12-10T20:18:19.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "Making the web a better place to discover and install apps",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+   "date": "2026-12-10T17:31:13.000Z"
   },
   {
    "topic": "windows",
@@ -84,27 +121,6 @@
    "title": "Announcing new builds for 4 December 2026",
    "link": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
    "date": "2026-12-04T18:05:50.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "2026 – A year in recap – Windows Accessibility",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "date": "2026-12-03T17:00:00.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Announcing new builds for 20 November 2026",
-   "link": "https://blogs.windows.com/windows-insider/2026/11/20/announcing-new-builds-for-20-november-2026/",
-   "date": "2026-11-20T18:05:27.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Hybrid intelligence on the Web: Introducing Aion Instruct and Prompt API in Microsoft Edge",
-   "link": "https://blogs.windows.com/msedgedev/2026/11/19/hybrid-intelligence-on-the-web-introducing-aion-instruct-and-prompt-api-in-microsoft-edge/",
-   "date": "2026-11-19T23:08:46.000Z"
   }
  ]
 }
