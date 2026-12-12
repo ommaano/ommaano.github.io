@@ -1,15 +1,36 @@
 {
- "updated": "2026-12-11T20:48:35.818Z",
+ "updated": "2026-12-12T19:34:49.155Z",
  "sources": [
-  "ok   BleepingComputer (windows): 2",
+  "ok   BleepingComputer (windows): 1",
   "ok   BleepingComputer (networking): 0",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
-  "ok   Krebs on Security (security): 4",
+  "ok   Krebs on Security (security): 3",
   "ok   Windows Blog (windows): 7"
  ],
  "items": [
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "EVE Online data breach exposes players' real-world identities",
+   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+   "date": "2026-12-12T17:50:56.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+   "date": "2026-12-12T15:16:54.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+   "date": "2026-12-12T14:10:19.000Z"
+  },
   {
    "topic": "security",
    "source": "BleepingComputer",
@@ -46,13 +67,6 @@
    "date": "2026-12-11T17:30:58.000Z"
   },
   {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-   "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-   "date": "2026-12-11T17:09:20.000Z"
-  },
-  {
    "topic": "windows",
    "source": "Windows Blog",
    "title": "A new collection of Windows wallpapers, designed for you",
@@ -60,32 +74,11 @@
    "date": "2026-12-11T17:00:58.000Z"
   },
   {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-   "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-   "date": "2026-12-11T15:01:11.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "Krebs on Security",
-   "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-   "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-   "date": "2026-12-11T13:07:34.000Z"
-  },
-  {
    "topic": "windows",
    "source": "BleepingComputer",
    "title": "Microsoft confirms Windows Hello issues after December updates",
    "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
    "date": "2026-12-11T08:23:15.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft releases emergency patch for new IIS zero-day exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
-   "date": "2026-12-10T20:18:19.000Z"
   },
   {
    "topic": "windows",
@@ -121,6 +114,13 @@
    "title": "Announcing new builds for 4 December 2026",
    "link": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
    "date": "2026-12-04T18:05:50.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "2026 – A year in recap – Windows Accessibility",
+   "link": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
+   "date": "2026-12-03T17:00:00.000Z"
   }
  ]
 }
