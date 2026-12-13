@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-12T19:34:49.155Z",
+ "updated": "2026-12-13T19:00:39.871Z",
  "sources": [
   "ok   BleepingComputer (windows): 1",
-  "ok   BleepingComputer (networking): 0",
+  "ok   BleepingComputer (networking): 1",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
@@ -10,6 +10,13 @@
   "ok   Windows Blog (windows): 7"
  ],
  "items": [
+  {
+   "topic": "networking",
+   "source": "BleepingComputer",
+   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+   "date": "2026-12-13T15:26:13.000Z"
+  },
   {
    "topic": "security",
    "source": "BleepingComputer",
