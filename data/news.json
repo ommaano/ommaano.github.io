@@ -1,15 +1,78 @@
 {
- "updated": "2026-12-13T19:00:39.871Z",
+ "updated": "2026-12-14T20:45:09.004Z",
  "sources": [
-  "ok   BleepingComputer (windows): 1",
-  "ok   BleepingComputer (networking): 1",
+  "ok   BleepingComputer (windows): 4",
+  "ok   BleepingComputer (networking): 2",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
   "ok   Krebs on Security (security): 3",
-  "ok   Windows Blog (windows): 7"
+  "ok   Windows Blog (windows): 8"
  ],
  "items": [
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
+   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
+   "date": "2026-12-14T19:32:22.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "More control for developers over focus, media, and performance in complex web apps",
+   "link": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
+   "date": "2026-12-14T16:36:37.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+   "date": "2026-12-14T16:36:17.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Backup is now a security control: Building the 2027 MSP stack",
+   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+   "date": "2026-12-14T15:01:11.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
+   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
+   "date": "2026-12-14T14:04:56.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
+   "date": "2026-12-14T12:53:26.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft says December security updates may fail on some PCs",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
+   "date": "2026-12-14T11:46:23.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Deloitte discloses data breach affecting employee payroll info",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
+   "date": "2026-12-14T10:40:07.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
+   "date": "2026-12-14T08:44:29.000Z"
+  },
   {
    "topic": "networking",
    "source": "BleepingComputer",
@@ -46,46 +109,11 @@
    "date": "2026-12-11T20:16:48.000Z"
   },
   {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Logitech Harmony cloud outage leaves TV remotes unusable for days",
-   "link": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "date": "2026-12-11T19:28:28.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Czech government shuts down IT systems to contain cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "date": "2026-12-11T18:20:25.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Unpatched critical orjson Python library flaws allow code execution",
-   "link": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-   "date": "2026-12-11T17:48:35.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "FL Studio tells users 'please update' to fix code execution flaw",
-   "link": "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
-   "date": "2026-12-11T17:30:58.000Z"
-  },
-  {
    "topic": "windows",
    "source": "Windows Blog",
    "title": "A new collection of Windows wallpapers, designed for you",
    "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
    "date": "2026-12-11T17:00:58.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft confirms Windows Hello issues after December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-   "date": "2026-12-11T08:23:15.000Z"
   },
   {
    "topic": "windows",
@@ -100,34 +128,6 @@
    "title": "Windows PC gaming in 2026: More playing, less waiting",
    "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
    "date": "2026-12-09T16:00:39.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Post-quantum certificate changes coming to Microsoft Edge",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/",
-   "date": "2026-12-05T00:00:16.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Copilot Code (Preview) now available to Windows Insiders: build the tool you’ve been wishing for",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
-   "date": "2026-12-04T18:06:50.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Announcing new builds for 4 December 2026",
-   "link": "https://blogs.windows.com/windows-insider/2026/12/04/announcing-new-builds-for-4-december-2026/",
-   "date": "2026-12-04T18:05:50.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "2026 – A year in recap – Windows Accessibility",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/03/2026-a-year-in-recap-windows-accessibility/",
-   "date": "2026-12-03T17:00:00.000Z"
   }
  ]
 }
