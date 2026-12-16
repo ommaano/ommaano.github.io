@@ -1,21 +1,105 @@
 {
- "updated": "2026-12-14T20:45:09.004Z",
+ "updated": "2026-12-16T00:18:48.587Z",
  "sources": [
   "ok   BleepingComputer (windows): 4",
-  "ok   BleepingComputer (networking): 2",
+  "ok   BleepingComputer (networking): 0",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
   "ok   Krebs on Security (security): 3",
-  "ok   Windows Blog (windows): 8"
+  "ok   Windows Blog (windows): 9"
  ],
  "items": [
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Critical Python fastcore flaw unpatched 5 months after disclosure",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
-   "date": "2026-12-14T19:32:22.000Z"
+   "title": "Hackers breach Redsys payment gateway, 500,000 credit cards exposed",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-redsys-payment-gateway-500-000-credit-cards-exposed/",
+   "date": "2026-12-15T20:53:52.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "AI-powered attack hijacked DEUTZ SerDia updates to push infostealer",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-attack-hijacked-deutz-serdia-updates-to-push-infostealer/",
+   "date": "2026-12-15T20:00:03.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "date": "2026-12-15T16:18:25.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Trend Micro discloses data breach after NemesIIS attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+   "date": "2026-12-15T16:00:30.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Cloud security: Credentials can be rotated, but trust can't",
+   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+   "date": "2026-12-15T15:01:11.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Woolworths reports $180 million sales loss after cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+   "date": "2026-12-15T11:14:19.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft warns of freezes, performance issues on PCs without TPM",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+   "date": "2026-12-15T09:54:27.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+   "date": "2026-12-15T08:55:30.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+   "date": "2026-12-15T08:47:51.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Barnes & Noble discloses data breach exposing customer info",
+   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+   "date": "2026-12-15T07:29:12.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "Announcing new builds for 14 December 2026",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
+   "date": "2026-12-14T22:05:36.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+   "date": "2026-12-14T21:56:54.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Official Windows Mailbird installer compromised to push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+   "date": "2026-12-14T20:59:49.000Z"
   },
   {
    "topic": "windows",
@@ -23,90 +107,6 @@
    "title": "More control for developers over focus, media, and performance in complex web apps",
    "link": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
    "date": "2026-12-14T16:36:37.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
-   "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
-   "date": "2026-12-14T16:36:17.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Backup is now a security control: Building the 2027 MSP stack",
-   "link": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
-   "date": "2026-12-14T15:01:11.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails",
-   "link": "https://www.bleepingcomputer.com/news/security/microsoft-365-flaw-let-hackers-spoof-100-plus-brands-in-phishing-emails/",
-   "date": "2026-12-14T14:04:56.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft: Windows Server 2016 reaches end of support next month",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/",
-   "date": "2026-12-14T12:53:26.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft says December security updates may fail on some PCs",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
-   "date": "2026-12-14T11:46:23.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Deloitte discloses data breach affecting employee payroll info",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/",
-   "date": "2026-12-14T10:40:07.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft releases emergency fix for Windows Bluetooth issues",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/",
-   "date": "2026-12-14T08:44:29.000Z"
-  },
-  {
-   "topic": "networking",
-   "source": "BleepingComputer",
-   "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-   "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-   "date": "2026-12-13T15:26:13.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "EVE Online data breach exposes players' real-world identities",
-   "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-   "date": "2026-12-12T17:50:56.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-   "date": "2026-12-12T15:16:54.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-   "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-   "date": "2026-12-12T14:10:19.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Ryanair data breach at payment provider impacts 500,000 passengers",
-   "link": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "date": "2026-12-11T20:16:48.000Z"
   },
   {
    "topic": "windows",
@@ -121,13 +121,6 @@
    "title": "Making the web a better place to discover and install apps",
    "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
    "date": "2026-12-10T17:31:13.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Windows PC gaming in 2026: More playing, less waiting",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/09/windows-pc-gaming-in-2026-more-playing-less-waiting/",
-   "date": "2026-12-09T16:00:39.000Z"
   }
  ]
 }
