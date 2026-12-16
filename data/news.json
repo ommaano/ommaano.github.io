@@ -1,15 +1,64 @@
 {
- "updated": "2026-12-16T00:18:48.587Z",
+ "updated": "2026-12-16T15:21:00.313Z",
  "sources": [
   "ok   BleepingComputer (windows): 4",
   "ok   BleepingComputer (networking): 0",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
-  "ok   Krebs on Security (security): 3",
+  "ok   Krebs on Security (security): 4",
   "ok   Windows Blog (windows): 9"
  ],
  "items": [
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+   "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+   "date": "2026-12-16T15:00:10.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Webinar: How browser-based attacks bypass traditional security defenses",
+   "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
+   "date": "2026-12-16T13:01:09.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft fixes Windows Hello issues caused by December updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+   "date": "2026-12-16T10:54:04.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Allstate blames service disruptions on AI-driven cyberattacks",
+   "link": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+   "date": "2026-12-16T09:34:00.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
+   "date": "2026-12-16T08:29:14.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Insurance giant MetLife discloses breach of groups benefits portals",
+   "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/",
+   "date": "2026-12-16T07:19:18.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "Krebs on Security",
+   "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+   "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+   "date": "2026-12-16T03:00:29.000Z"
+  },
   {
    "topic": "security",
    "source": "BleepingComputer",
@@ -28,29 +77,8 @@
    "topic": "windows",
    "source": "BleepingComputer",
    "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+   "link": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
    "date": "2026-12-15T16:18:25.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Trend Micro discloses data breach after NemesIIS attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
-   "date": "2026-12-15T16:00:30.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Cloud security: Credentials can be rotated, but trust can't",
-   "link": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
-   "date": "2026-12-15T15:01:11.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Woolworths reports $180 million sales loss after cyberattacks",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
-   "date": "2026-12-15T11:14:19.000Z"
   },
   {
    "topic": "windows",
@@ -60,13 +88,6 @@
    "date": "2026-12-15T09:54:27.000Z"
   },
   {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Hackers automate NemesIIS exploitation with self-spreading malware",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
-   "date": "2026-12-15T08:55:30.000Z"
-  },
-  {
    "topic": "windows",
    "source": "BleepingComputer",
    "title": "Microsoft pushes emergency hotpatch for Windows startup issues",
@@ -74,32 +95,11 @@
    "date": "2026-12-15T08:47:51.000Z"
   },
   {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Barnes & Noble discloses data breach exposing customer info",
-   "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
-   "date": "2026-12-15T07:29:12.000Z"
-  },
-  {
    "topic": "windows",
    "source": "Windows Blog",
    "title": "Announcing new builds for 14 December 2026",
    "link": "https://blogs.windows.com/windows-insider/2026/12/14/announcing-new-builds-for-11-december-2026/",
    "date": "2026-12-14T22:05:36.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
-   "date": "2026-12-14T21:56:54.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Official Windows Mailbird installer compromised to push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
-   "date": "2026-12-14T20:59:49.000Z"
   },
   {
    "topic": "windows",
