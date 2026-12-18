@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17T10:55:43.769Z",
+ "updated": "2026-12-18T10:29:59.600Z",
  "sources": [
   "ok   BleepingComputer (windows): 2",
-  "ok   BleepingComputer (networking): 1",
+  "ok   BleepingComputer (networking): 0",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
@@ -13,23 +13,72 @@
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "New GhostBroker Android malware uses 133 exploits to root devices",
-   "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
-   "date": "2026-12-17T10:00:00.000Z"
+   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
+   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+   "date": "2026-12-18T10:20:40.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "US Justice Department confirms cyberattack amid AI hacking wave",
-   "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
-   "date": "2026-12-17T01:34:34.000Z"
+   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+   "date": "2026-12-18T09:16:32.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
-   "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
-   "date": "2026-12-16T22:32:21.000Z"
+   "title": "1Password links November security breach to fake job interview",
+   "link": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+   "date": "2026-12-18T08:13:51.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Booking.com warns of third-party breach exposing ID verification data",
+   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+   "date": "2026-12-17T20:19:23.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Redis suffers security breach exposing customer database backups",
+   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+   "date": "2026-12-17T19:24:00.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Germany sends Android device alerts to Keenadu malware victims",
+   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+   "date": "2026-12-17T17:32:37.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+   "date": "2026-12-17T16:38:25.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+   "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+   "date": "2026-12-17T15:29:51.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+   "date": "2026-12-17T12:21:42.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "BleepingComputer",
+   "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+   "date": "2026-12-17T11:19:46.000Z"
   },
   {
    "topic": "windows",
@@ -37,41 +86,6 @@
    "title": "Announcing Experimental build for 16 December 2026",
    "link": "https://blogs.windows.com/windows-insider/2026/12/16/announcing-experimental-build-for-16-december-2026/",
    "date": "2026-12-16T22:05:24.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Hostelworld data breach exposes guest bookings, contact details",
-   "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-   "date": "2026-12-16T21:37:40.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Resy dining reservation service taken offline after security incident",
-   "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-   "date": "2026-12-16T20:46:03.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-   "date": "2026-12-16T20:42:34.000Z"
-  },
-  {
-   "topic": "networking",
-   "source": "BleepingComputer",
-   "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T19:04:36.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-   "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-   "date": "2026-12-16T18:15:05.000Z"
   },
   {
    "topic": "windows",
@@ -86,27 +100,6 @@
    "title": "Announcing the Microsoft Store Awards 2026 winners",
    "link": "https://blogs.windows.com/windowsdeveloper/2026/12/16/announcing-the-microsoft-store-awards-2026-winners/",
    "date": "2026-12-16T17:00:50.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-   "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-   "date": "2026-12-16T16:46:07.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-   "date": "2026-12-16T15:28:51.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "BleepingComputer",
-   "title": "Microsoft fixes Windows Hello issues caused by December updates",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-   "date": "2026-12-16T10:54:04.000Z"
   },
   {
    "topic": "windows",
