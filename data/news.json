@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:59:32.099Z",
+ "updated": "2026-12-20T10:05:06.420Z",
  "sources": [
   "ok   BleepingComputer (windows): 0",
   "ok   BleepingComputer (networking): 0",
@@ -10,6 +10,20 @@
   "ok   Windows Blog (windows): 10"
  ],
  "items": [
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "date": "2026-12-19T15:26:32.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "date": "2026-12-19T15:17:34.000Z"
+  },
   {
    "topic": "security",
    "source": "BleepingComputer",
@@ -58,20 +72,6 @@
    "title": "New Barracuda ESG vulnerability exploited in zero-day attacks",
    "link": "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
    "date": "2026-12-18T11:24:48.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Deloitte data breach exposed info of nearly 390,000 employees",
-   "link": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
-   "date": "2026-12-18T10:20:40.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-   "date": "2026-12-18T09:16:32.000Z"
   },
   {
    "topic": "windows",
