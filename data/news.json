@@ -1,70 +1,84 @@
 {
- "updated": "2026-12-21T11:44:35.361Z",
+ "updated": "2026-12-22T11:28:59.189Z",
  "sources": [
   "ok   BleepingComputer (windows): 0",
   "ok   BleepingComputer (networking): 0",
   "FAIL MyBroadband (networking): HTTP 403",
   "ok   TechCentral (networking): 0",
   "ok   BleepingComputer (security): 15",
-  "ok   Krebs on Security (security): 4",
+  "ok   Krebs on Security (security): 5",
   "ok   Windows Blog (windows): 10"
  ],
  "items": [
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "European railway operator Eurostar discloses data breach",
-   "link": "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
-   "date": "2026-12-21T11:38:02.000Z"
+   "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
+   "date": "2026-12-22T11:11:31.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
-   "link": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
-   "date": "2026-12-21T03:53:54.000Z"
+   "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
+   "date": "2026-12-22T10:05:05.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
-   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-   "date": "2026-12-20T15:26:44.000Z"
+   "title": "US charges ShinyHunters members of operating BreachForums hacker forum",
+   "link": "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+   "date": "2026-12-22T09:01:11.000Z"
+  },
+  {
+   "topic": "security",
+   "source": "Krebs on Security",
+   "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
+   "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+   "date": "2026-12-21T23:05:56.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
-   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
-   "date": "2026-12-19T15:26:32.000Z"
+   "title": "Yazio data breach exposes personal data of 26.5 million users",
+   "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+   "date": "2026-12-21T23:00:16.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
-   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "date": "2026-12-19T15:17:34.000Z"
+   "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
+   "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "date": "2026-12-21T21:02:55.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "Closing out 2026 with gratitude to the Windows Insider community",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/21/closing-out-2026-with-gratitude-to-the-windows-insider-community/",
+   "date": "2026-12-21T20:00:11.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
-   "date": "2026-12-18T22:41:27.000Z"
+   "title": "AI-powered ARTEX attacks target US chipmakers, federal agencies",
+   "link": "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+   "date": "2026-12-21T19:02:59.000Z"
+  },
+  {
+   "topic": "windows",
+   "source": "Windows Blog",
+   "title": "Announcing Experimental (26H1) build for 21 December 2026",
+   "link": "https://blogs.windows.com/windows-insider/2026/12/21/announcing-experimental-26h1-build-for-21-december-2026/",
+   "date": "2026-12-21T18:03:18.000Z"
   },
   {
    "topic": "security",
    "source": "BleepingComputer",
-   "title": "FreshBooks takes accounting platform offline after security threat",
-   "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-   "date": "2026-12-18T21:11:31.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-   "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-   "date": "2026-12-18T20:12:09.000Z"
+   "title": "LastPass warns of new phishing attacks targeting master passwords",
+   "link": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+   "date": "2026-12-21T16:01:21.000Z"
   },
   {
    "topic": "windows",
@@ -107,20 +121,6 @@
    "title": "More control for developers over focus, media, and performance in complex web apps",
    "link": "https://blogs.windows.com/msedgedev/2026/12/14/more-control-for-developers-over-focus-media-and-performance-in-complex-web-apps/",
    "date": "2026-12-14T16:36:37.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "A new collection of Windows wallpapers, designed for you",
-   "link": "https://blogs.windows.com/windowsexperience/2026/12/11/a-new-collection-of-windows-wallpapers-designed-for-you/",
-   "date": "2026-12-11T17:00:58.000Z"
-  },
-  {
-   "topic": "windows",
-   "source": "Windows Blog",
-   "title": "Making the web a better place to discover and install apps",
-   "link": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-   "date": "2026-12-10T17:31:13.000Z"
   }
  ]
 }
