@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:28:54.494Z",
+ "updated": "2026-12-26T10:56:27.177Z",
  "sources": [
   "ok   BleepingComputer (windows): 1",
   "ok   BleepingComputer (networking): 1",
@@ -10,6 +10,13 @@
   "ok   Windows Blog (windows): 10"
  ],
  "items": [
+  {
+   "topic": "security",
+   "source": "BleepingComputer",
+   "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+   "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+   "date": "2026-12-25T15:21:32.000Z"
+  },
   {
    "topic": "security",
    "source": "BleepingComputer",
@@ -65,13 +72,6 @@
    "title": "W3C resets all account passwords after hackers breach its systems",
    "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
    "date": "2026-12-23T18:33:14.000Z"
-  },
-  {
-   "topic": "security",
-   "source": "BleepingComputer",
-   "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
-   "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
-   "date": "2026-12-23T17:40:49.000Z"
   },
   {
    "topic": "networking",
